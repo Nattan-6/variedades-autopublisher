@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidade — Variedades AutoPublisher</title>
+  <meta name="description" content="Política de Privacidade do Variedades AutoPublisher: dados tratados, finalidades, retenção, exclusão, segurança, revogação de acesso e contato.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">VA</span> Variedades AutoPublisher</a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="./">Início</a>
+        <a href="./#fases">Fases</a>
+        <a href="#contato">Contato</a>
+        <a href="politica-de-privacidade.html" aria-current="page">Política de Privacidade</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap doc">
+    <h1>Política de Privacidade</h1>
+    <p class="meta">Variedades AutoPublisher · Vigente a partir de 16 de dezembro de 2026 · Última atualização: 16 de dezembro de 2026</p>
+
+    <p>Esta política explica como o aplicativo <strong>Variedades AutoPublisher</strong> (“aplicativo”) tratará dados ao se integrar ao Pinterest e a outras plataformas. Ela segue as Diretrizes para Desenvolvedores e os Termos para Desenvolvedores e API do Pinterest e a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD).</p>
+
+    <div class="note"><strong>Estado atual:</strong> o aplicativo está em desenvolvimento. As funcionalidades descritas abaixo são <strong>planejadas</strong> e ainda não estão implementadas. Hoje o projeto não coleta, não armazena e não processa dados de nenhuma conta. Esta política será atualizada antes de qualquer mudança relevante.</div>
+
+    <nav class="toc" aria-label="Índice">
+      <ol>
+        <li><a href="#responsavel">Responsável e uso exclusivo</a></li>
+        <li><a href="#funcionalidades">Funcionalidades planejadas</a></li>
+        <li><a href="#dados">Dados necessários</a></li>
+        <li><a href="#finalidades">Finalidades do tratamento</a></li>
+        <li><a href="#compartilhamento">Compartilhamento</a></li>
+        <li><a href="#retencao">Retenção</a></li>
+        <li><a href="#exclusao">Exclusão de dados</a></li>
+        <li><a href="#seguranca">Segurança</a></li>
+        <li><a href="#revogacao">Revogação de acesso</a></li>
+        <li><a href="#afiliados">Conteúdo comercial e links de afiliados</a></li>
+        <li><a href="#site">Este site, cookies e hospedagem</a></li>
+        <li><a href="#direitos">Direitos do titular</a></li>
+        <li><a href="#alteracoes">Alterações desta política</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ol>
+    </nav>
+
+    <section id="responsavel">
+      <h2>1. Responsável e uso exclusivo</h2>
+      <p>O responsável pelo aplicativo e pelo tratamento dos dados é <strong>Variedades AutoPublisher</strong>, contato: <a href="mailto:jhimynattan@hotmail.com">jhimynattan@hotmail.com</a>.</p>
+      <p>O aplicativo é destinado ao <strong>uso exclusivo de seu proprietário</strong>. Ele não é disponibilizado ao público, não permite cadastro de terceiros e acessará somente a conta comercial do Pinterest do próprio proprietário. O aplicativo não é destinado a menores de idade.</p>
+    </section>
+
+    <section id="funcionalidades">
+      <h2>2. Funcionalidades planejadas</h2>
+      <p>Na Fase 1 (Pinterest), o aplicativo deverá:</p>
+      <ul>
+        <li>conectar-se à conta do proprietário por meio da <strong>autenticação oficial OAuth 2.0</strong> do Pinterest;</li>
+        <li>ler as informações básicas da conta e a lista de pastas (boards), para que o proprietário escolha onde publicar;</li>
+        <li>criar Pins de produtos (imagem, título, descrição e link de destino) na conta do proprietário, <strong>somente após o proprietário selecionar e aprovar cada publicação</strong>;</li>
+        <li>consultar os Pins criados pelo próprio aplicativo, para conferência.</li>
+      </ul>
+      <p>O aplicativo <strong>não</strong> seguirá contas, não comentará, não enviará mensagens, não salvará Pins de terceiros, não fará raspagem de dados e não realizará nenhuma ação sem escolha explícita do proprietário.</p>
+      <p>As Fases 2 (Telegram) e 3 (site próprio de ofertas) ainda estão em planejamento e não utilizarão dados obtidos pela API do Pinterest. Esta política será atualizada quando essas fases forem desenvolvidas.</p>
+    </section>
+
+    <section id="dados">
+      <h2>3. Dados necessários</h2>
+      <p>Somente os dados mínimos para as funcionalidades acima serão tratados. Os escopos de permissão previstos são <code>user_accounts:read</code>, <code>boards:read</code>, <code>pins:read</code> e <code>pins:write</code>.</p>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th>Dado</th><th>Origem</th><th>Por que é necessário</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Token de acesso e token de atualização OAuth</td><td>Pinterest, após autorização do proprietário</td><td>Fazer chamadas autorizadas à API em nome da conta do proprietário</td></tr>
+            <tr><td>Identificador e nome de usuário da conta</td><td>API do Pinterest</td><td>Confirmar que a conta conectada é a do proprietário</td></tr>
+            <tr><td>Identificadores e nomes das pastas (boards)</td><td>API do Pinterest</td><td>Escolher a pasta de destino de cada Pin</td></tr>
+            <tr><td>Identificadores dos Pins criados pelo aplicativo</td><td>API do Pinterest</td><td>Evitar publicações duplicadas e conferir o que foi publicado</td></tr>
+            <tr><td>Informações dos produtos (imagem, título, descrição, link)</td><td>Fornecidas pelo proprietário</td><td>Montar o conteúdo de cada Pin</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>O aplicativo <strong>não</strong> solicita nem armazena senhas ou cookies de sessão do Pinterest e não acessa dados de outros usuários do Pinterest.</p>
+    </section>
+
+    <section id="finalidades">
+      <h2>4. Finalidades do tratamento</h2>
+      <p>Os dados serão usados exclusivamente para autenticar a conta do proprietário e publicar, nela, o conteúdo que ele aprovar. Não serão usados para publicidade fora do Pinterest, para criação de perfis, para combinação com dados de outros serviços nem para treinar ou aprimorar modelos de inteligência artificial ou aprendizado de máquina.</p>
+      <p>Como o aplicativo é de uso próprio, o tratamento tem como base a execução do serviço solicitado pelo próprio titular da conta e o seu consentimento, dado na tela oficial de autorização do Pinterest.</p>
+    </section>
+
+    <section id="compartilhamento">
+      <h2>5. Compartilhamento</h2>
+      <p>Os dados obtidos pela API do Pinterest <strong>não serão vendidos, alugados nem compartilhados</strong> com terceiros, incluindo redes de publicidade e corretores de dados. As informações trafegam apenas entre o aplicativo e o próprio Pinterest.</p>
+    </section>
+
+    <section id="retencao">
+      <h2>6. Retenção</h2>
+      <ul>
+        <li><strong>Tokens OAuth:</strong> mantidos somente enquanto a conexão com o Pinterest estiver ativa e excluídos ao revogar o acesso ou ao encerrar o projeto.</li>
+        <li><strong>Dados da conta e das pastas:</strong> consultados na API quando necessários, sem cópia permanente.</li>
+        <li><strong>Identificadores dos Pins criados:</strong> mantidos apenas enquanto forem necessários para controle das publicações, por no máximo 90 dias.</li>
+      </ul>
+      <p>Seguindo as diretrizes do Pinterest, o aplicativo não manterá cópias de informações obtidas pela API além do estritamente necessário e voltará a consultar a API sempre que precisar delas.</p>
+    </section>
+
+    <section id="exclusao">
+      <h2>7. Exclusão de dados</h2>
+      <p>Os dados armazenados serão excluídos automaticamente quando o acesso for revogado ou quando os prazos acima terminarem. A exclusão também pode ser pedida a qualquer momento pelo e-mail <a href="mailto:jhimynattan@hotmail.com">jhimynattan@hotmail.com</a> e será concluída em até 30 dias. Os Pins publicados permanecem na conta do Pinterest e podem ser apagados diretamente pela plataforma.</p>
+    </section>
+
+    <section id="seguranca">
+      <h2>8. Segurança</h2>
+      <ul>
+        <li>Autenticação apenas pelo fluxo oficial OAuth 2.0 do Pinterest, com os escopos mínimos necessários.</li>
+        <li>Comunicação com a API sempre por conexão criptografada (HTTPS).</li>
+        <li>Tokens, o App Secret e demais credenciais guardados em local protegido e de acesso restrito ao proprietário, <strong>nunca</strong> em repositórios públicos ou no código-fonte publicado.</li>
+        <li>Acesso exclusivo do proprietário; nenhuma credencial de terceiros é solicitada ou usada.</li>
+      </ul>
+      <p>Nenhum sistema é totalmente imune a falhas. Em caso de incidente que afete os dados, as credenciais serão revogadas e substituídas imediatamente.</p>
+    </section>
+
+    <section id="revogacao">
+      <h2>9. Revogação de acesso</h2>
+      <p>O acesso do aplicativo pode ser revogado a qualquer momento nas configurações da conta do Pinterest, na área de aplicativos conectados. Após a revogação, o aplicativo deixa de acessar a conta e os tokens armazenados são excluídos. A revogação também pode ser pedida pelo e-mail de contato.</p>
+    </section>
+
+    <section id="afiliados">
+      <h2>10. Conteúdo comercial e links de afiliados</h2>
+      <p>O conteúdo publicado pelo aplicativo é de natureza comercial e <strong>poderá conter links de afiliados</strong>, como os do programa de afiliados da Shopee. Quando uma compra é feita por esses links, o proprietário pode receber uma comissão, sem custo adicional para quem compra. As publicações seguirão as regras de conteúdo comercial e de divulgação de parcerias das plataformas utilizadas.</p>
+      <p>As lojas e marketplaces de destino têm suas próprias políticas de privacidade, que regem os dados tratados por eles quando o visitante acessa um link.</p>
+    </section>
+
+    <section id="site">
+      <h2>11. Este site, cookies e hospedagem</h2>
+      <p>Este site é apenas informativo. Ele não possui formulários, não usa cookies e não utiliza ferramentas de análise ou rastreamento. O site é hospedado no GitHub Pages, que pode registrar dados técnicos de acesso (como endereço IP) para segurança e funcionamento do serviço, conforme a Declaração de Privacidade do GitHub.</p>
+    </section>
+
+    <section id="direitos">
+      <h2>12. Direitos do titular</h2>
+      <p>Nos termos da LGPD, o titular pode solicitar confirmação de tratamento, acesso, correção, eliminação dos dados e revogação do consentimento, entre outros direitos, pelo e-mail de contato.</p>
+    </section>
+
+    <section id="alteracoes">
+      <h2>13. Alterações desta política</h2>
+      <p>Esta política será atualizada sempre que funcionalidades forem implementadas ou alteradas. A data da última atualização aparece no início desta página.</p>
+    </section>
+
+    <section id="contato">
+      <h2>14. Contato</h2>
+      <p>Responsável: Variedades AutoPublisher<br>
+      E-mail: <a href="mailto:jhimynattan@hotmail.com">jhimynattan@hotmail.com</a></p>
+      <p>O Variedades AutoPublisher é um projeto independente e não é afiliado, patrocinado ou endossado pelo Pinterest ou pela Shopee.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Variedades AutoPublisher</span>
+      <a href="./">Página inicial</a>
+    </div>
+  </footer>
+</body>
+</html>
