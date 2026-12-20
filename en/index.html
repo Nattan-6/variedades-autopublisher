@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Variedades AutoPublisher — personal affiliate-marketing dashboard</title>
+  <meta name="description" content="Variedades AutoPublisher: a local dashboard, for the owner's exclusive use, that selects Shopee products through the official affiliate API, prepares drafts and only moves forward after individual approval.">
+  <link rel="alternate" hreflang="pt-BR" href="https://nattan-6.github.io/variedades-autopublisher/">
+  <link rel="alternate" hreflang="en" href="https://nattan-6.github.io/variedades-autopublisher/en/">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">VA</span> Variedades AutoPublisher</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#demo">Demo</a>
+        <a href="#pinterest">Pinterest</a>
+        <a href="#affiliate">Affiliate links</a>
+        <a href="#contact">Contact</a>
+        <a href="privacy-policy.html">Privacy</a>
+        <span class="lang" role="group" aria-label="Language">
+          <a href="../" lang="pt-BR" hreflang="pt-BR" title="Ler este site em português">PT</a><span aria-current="true">EN</span>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <span class="badge">Personal tool · for the owner's exclusive use</span>
+        <h1>Promoting offers with smart selection and individual approval</h1>
+        <p class="lead">Variedades AutoPublisher is a dashboard that runs on the owner's own computer. It pulls products from Shopee's official affiliate API, helps pick the best ones and prepares draft posts — which only move forward after the owner reviews and approves each one.</p>
+        <div class="cta">
+          <a class="btn" href="#how-it-works">See how it works</a>
+          <a class="btn ghost" href="privacy-policy.html">Privacy Policy</a>
+        </div>
+      </div>
+      <aside class="glance" aria-label="Current status">
+        <h2>Current status</h2>
+        <ul>
+          <li><span class="status on">Active</span><span>Official integration with the Shopee Affiliate API</span></li>
+          <li><span class="status on">Active</span><span>Smart selection, drafts and approval queue</span></li>
+          <li><span class="status on">Active</span><span>Local scheduling (only reserves time slots)</span></li>
+          <li><span class="status off">Planned</span><span>Publishing to Pinterest via OAuth and the official API — not active yet</span></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <main id="content" class="wrap">
+    <section id="about">
+      <p class="eyebrow">About</p>
+      <h2>What it is for, and for whom</h2>
+      <p class="intro">The application supports a small, personal commercial activity: affiliate marketing of marketplace products, starting with Shopee.</p>
+      <div class="split">
+        <div>
+          <h3>Commercial purpose</h3>
+          <p>The goal is to promote marketplace products through the owner's own affiliate links. The dashboard organizes work that used to be manual: finding well-rated products, checking price and commission, generating the official link and drafting the post text.</p>
+        </div>
+        <div>
+          <h3>For the owner's exclusive use</h3>
+          <p>The application is <strong>not offered to the public</strong>: there is no sign-up for other people, no third-party accounts and no service for customers. It runs only on the owner's computer, answers only on <code>localhost</code> and acts only on the owner's own accounts.</p>
+        </div>
+      </div>
+      <div class="note"><strong>Responsible person:</strong> Jhimy Nattan de Souza. Independent project, not affiliated with Pinterest, Shopee or any other marketplace mentioned.</div>
+    </section>
+
+    <section id="status">
+      <p class="eyebrow">Transparency</p>
+      <h2>What exists today and what is still a plan</h2>
+      <p class="intro">We keep what already works clearly separate from what is only planned.</p>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Feature</th><th>Status</th><th>Notes</th></tr></thead>
+          <tbody>
+            <tr><td>Shopee catalog import (official feed files)</td><td><span class="status on">Active</span></td><td>Data is kept in a local database on the owner's computer.</td></tr>
+            <tr><td>Shopee Affiliate API (offer lookup and link generation)</td><td><span class="status on">Active</span></td><td>Shopee's official authentication, within its own usage limits.</td></tr>
+            <tr><td>Smart selection (niches, filters and commercial score)</td><td><span class="status on">Active</span></td><td>Transparent, editable rules; no artificial intelligence.</td></tr>
+            <tr><td>Draft posts</td><td><span class="status on">Active</span></td><td>Fixed-template text with an advertising disclosure.</td></tr>
+            <tr><td>Individual review and approval</td><td><span class="status on">Active</span></td><td>Nothing moves forward without the owner's explicit choice.</td></tr>
+            <tr><td>Local scheduling</td><td><span class="status on">Active</span></td><td>Only reserves a date and time in the dashboard; it does not send anything to any network.</td></tr>
+            <tr><td>Publishing to Pinterest through the official API (OAuth)</td><td><span class="status off">Planned</span></td><td>Does not exist yet. API access has not been granted to the application.</td></tr>
+            <tr><td>Re-checking price and offer through the API before publishing</td><td><span class="status off">Planned</span></td><td>Will be built together with publishing.</td></tr>
+            <tr><td>AI assistance in drafting text</td><td><span class="status off">Planned</span></td><td>Not implemented. See the <a href="privacy-policy.html#ai">Privacy Policy</a>.</td></tr>
+            <tr><td>Telegram and an own offers website</td><td><span class="status off">Planned</span></td><td>No date set.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="how-it-works">
+      <p class="eyebrow">How it works</p>
+      <h2>From catalog to approval, in five steps</h2>
+      <p class="intro">This is the dashboard's real workflow, as implemented today. The last, dashed step is still a plan.</p>
+      <ol class="steps">
+        <li><h3>Catalog and Shopee API</h3><p>Products come in through the official feeds and are refreshed through the Affiliate API.</p></li>
+        <li><h3>Smart selection</h3><p>Niches, filters and a commercial score point to the most promising products.</p></li>
+        <li><h3>Draft</h3><p>The dashboard builds a title, description and official affiliate link, with an advertising disclosure.</p></li>
+        <li><h3>Review and approval</h3><p>The owner checks each draft and approves or rejects it, one by one.</p></li>
+        <li><h3>Local scheduling</h3><p>Approved drafts get a date and time reserved in the dashboard.</p></li>
+        <li class="planned"><h3>Pinterest <span class="status off">Planned</span></h3><p>Publishing via OAuth and the official API, only after access is granted.</p></li>
+      </ol>
+
+      <div style="margin-top:28px">
+        <div class="detail">
+          <h3>Official Shopee integration</h3>
+          <div>
+            <p>The dashboard uses the <strong>Shopee Affiliate API</strong> with the owner's own credentials, kept only in a local file. With it, it refreshes price, discount, sales, rating and estimated commission of products and generates the official short affiliate links.</p>
+            <ul class="checks">
+              <li>Each generated link is checked: it is only validated if the final destination is the expected product.</li>
+              <li>A post can only be scheduled with a validated affiliate link.</li>
+              <li>There is an internal call limit per hour and per day, below the official limit.</li>
+              <li>No page scraping: data comes from the official feeds and API.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="detail">
+          <h3>Smart product selection</h3>
+          <div>
+            <p>Products are sorted into configurable niches (home organization, decor and lighting, functional kitchen, bed and bath, table setting and parties). Initial filters require a good rating, a minimum sales volume, a minimum commission, an image and a current offer. Then a <strong>60-point commercial score</strong> weighs commission, sales, rating, price and discount — every component is shown in detail.</p>
+            <ul class="checks">
+              <li>API lookups run in limited batches and only start after the owner confirms.</li>
+              <li>Missing data shows as “pending”, never as zero; old data is flagged as expired.</li>
+              <li>“Eligible” only means a product meets the commercial filters. It is not approval.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="detail">
+          <h3>Draft preparation</h3>
+          <div>
+            <p>For each chosen product the dashboard creates a draft with title, description, image and link. Today the text comes from a <strong>fixed template, with no artificial intelligence</strong>, and already includes the notice “Advertising: contains an affiliate link” (in Portuguese in the current interface).</p>
+          </div>
+        </div>
+        <div class="detail">
+          <h3>Individual review and approval</h3>
+          <div>
+            <p>Every draft starts as “awaiting approval”. The owner can edit the text, check the destination and approve or reject. To approve several at once, “I reviewed this Pin” must be ticked on each one. Editing something already approved sends it back for approval.</p>
+          </div>
+        </div>
+        <div class="detail">
+          <h3>Local scheduling</h3>
+          <div>
+            <p>Approved drafts with a validated link can receive a date and time within the owner's preferences (posts per day and time window). <strong>Today this only reserves slots in the dashboard</strong>: no process sends content to any network at the scheduled time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo">
+      <p class="eyebrow">Visual demo</p>
+      <h2>The dashboard from the inside</h2>
+      <p class="intro">The images below are captures of the real dashboard running with <strong>fictitious sample data</strong>: products, shops, prices, images and links are invented for this demo and labeled as such. No real data, credentials or links of the owner appear here. The interface language is Portuguese.</p>
+      <div class="shots">
+        <figure class="wide">
+          <div class="frame"><img src="../assets/img/demo-fila-revisao.png" width="1280" height="960" loading="lazy" alt="Publication queue screen of the dashboard, Awaiting approval tab, with two sample drafts, each with a placeholder image, text with an advertising notice, a validated affiliate link and Approve and Reject buttons."></div>
+          <figcaption><strong>Individual review and approval</strong>Each draft shows text, price, advertising notice and link status. The owner approves or rejects one by one. The screen states that nothing is sent to Pinterest.</figcaption>
+        </figure>
+        <figure>
+          <div class="frame"><img src="../assets/img/demo-selecao-ranking.png" width="1280" height="1330" loading="lazy" alt="Smart selection screen with indicators, filters and a table of sample products ranked by commercial score, with niche, shop and price."></div>
+          <figcaption><strong>Smart selection</strong>Ranking with niches, filters and each product's status. Sending to the queue only creates an “awaiting approval” item.</figcaption>
+        </figure>
+        <figure>
+          <div class="frame"><img src="../assets/img/demo-selecao-nota.png" width="980" height="800" loading="lazy" alt="Breakdown of the commercial score of a sample product, with points per component: commission, sales, rating, price and discount."></div>
+          <figcaption><strong>Commercial score explained</strong>Every point has a visible source. The remaining 40 points stay “not evaluated (future stage)”, with no invented data.</figcaption>
+        </figure>
+        <figure>
+          <div class="frame"><img src="../assets/img/demo-agendamento.png" width="1280" height="900" loading="lazy" alt="Scheduled tab of the publication queue, with a sample draft showing a reserved date and time."></div>
+          <figcaption><strong>Local scheduling</strong>Date and time reserved in the dashboard for approved drafts. It is only a local record.</figcaption>
+        </figure>
+        <figure class="phone">
+          <div class="frame"><img src="../assets/img/demo-celular.png" width="390" height="1000" loading="lazy" alt="Publication queue on a phone-sized screen, with a sample draft."></div>
+          <figcaption><strong>Phone-friendly</strong>The dashboard adapts to small screens when opened on the owner's own computer.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="pinterest">
+      <p class="eyebrow">Pinterest</p>
+      <h2>Planned integration, not active</h2>
+      <p class="intro">Publishing Pins to the owner's business account is the project's next step, but it is <strong>not implemented yet</strong> and API access has not been granted to the application. Today the dashboard publishes nothing to Pinterest.</p>
+      <div class="grid">
+        <article class="card">
+          <span class="status off">Planned</span>
+          <h3>OAuth and the official API</h3>
+          <p>The connection will use only Pinterest's official OAuth 2.0 authentication. The application will never ask for or store a password or session cookies. Planned scopes: <code>user_accounts:read</code>, <code>boards:read</code>, <code>pins:read</code> and <code>pins:write</code>.</p>
+        </article>
+        <article class="card">
+          <span class="status off">Planned</span>
+          <h3>Every Pin chosen and approved</h3>
+          <p>No Pin will be created unless the owner has chosen and approved it individually. No following accounts, commenting, messaging, saving others' Pins or bulk automatic actions.</p>
+        </article>
+        <article class="card">
+          <span class="status off">Planned</span>
+          <h3>No Pinterest data kept</h3>
+          <p>Information obtained through the API will be fetched on demand and not copied into a database. It will not be used to train AI models or shared with third parties.</p>
+        </article>
+      </div>
+      <div class="note warn"><strong>Native Pinterest/Shopee integration — a separate matter.</strong> The owner has also linked, inside the platforms themselves, their Pinterest account to the Shopee affiliate program. That link is managed by the platforms, <strong>does not use this application's Pinterest API</strong> and gives the dashboard no access to data and no permission to publish on Pinterest.</div>
+      <p>Details on data, retention, deletion and revocation are in the <a href="privacy-policy.html">Privacy Policy</a>.</p>
+    </section>
+
+    <section id="affiliate">
+      <p class="eyebrow">Transparency</p>
+      <h2>Affiliate links</h2>
+      <p>The content prepared by the project is commercial and contains <strong>affiliate links</strong> from the Shopee affiliate program. When someone buys through one of these links, the owner may earn a commission, <strong>at no extra cost to the buyer</strong>.</p>
+      <p>That is why the texts generated by the dashboard already carry an advertising notice and the <code>#publi</code> hashtag. Prices and offers can change; the text says the price is subject to change, and re-checking through the API before publishing is planned.</p>
+    </section>
+
+    <section id="commitments">
+      <p class="eyebrow">Commitments</p>
+      <h2>How the project behaves</h2>
+      <ul class="checks">
+        <li>Only official APIs, feeds and authentication of the platforms; no data scraping.</li>
+        <li>No action without the owner's explicit choice and approval; no spam or artificial engagement.</li>
+        <li>Minimal data, kept on the owner's computer; no sale or sharing with third parties.</li>
+        <li>Credentials and access keys in a local file, never in a public repository.</li>
+        <li>This website uses no cookies, trackers, analytics or third-party resources.</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <p class="eyebrow">Contact</p>
+      <h2>Responsible person and contact</h2>
+      <div class="contact">
+        <p><strong>Responsible:</strong> Jhimy Nattan de Souza</p>
+        <p><strong>Project:</strong> Variedades AutoPublisher</p>
+        <p><strong>Email:</strong> <a href="mailto:jhimynattan@hotmail.com">jhimynattan@hotmail.com</a></p>
+        <p><a href="privacy-policy.html">Privacy Policy</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="../" lang="pt-BR" hreflang="pt-BR">Versão em português</a>
+        <a href="mailto:jhimynattan@hotmail.com">Contact</a>
+      </div>
+      <p>© 2026 Variedades AutoPublisher — Jhimy Nattan de Souza. Independent project; not affiliated with, sponsored or endorsed by Pinterest, Shopee or other marketplaces mentioned. Brand names belong to their owners.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -3,91 +3,246 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Variedades AutoPublisher</title>
-  <meta name="description" content="Variedades AutoPublisher: projeto em desenvolvimento para divulgação de ofertas de marketplaces, de uso exclusivo do proprietário.">
+  <title>Variedades AutoPublisher — painel pessoal de marketing de afiliados</title>
+  <meta name="description" content="Variedades AutoPublisher: painel local, de uso exclusivo do proprietário, que seleciona produtos da Shopee pela API oficial de afiliados, prepara rascunhos e só avança com aprovação individual.">
+  <link rel="alternate" hreflang="pt-BR" href="https://nattan-6.github.io/variedades-autopublisher/">
+  <link rel="alternate" hreflang="en" href="https://nattan-6.github.io/variedades-autopublisher/en/">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">VA</span> Variedades AutoPublisher</a>
       <nav class="nav" aria-label="Navegação principal">
-        <a href="./" aria-current="page">Início</a>
-        <a href="#fases">Fases</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#demonstracao">Demonstração</a>
+        <a href="#pinterest">Pinterest</a>
+        <a href="#afiliados">Afiliados</a>
         <a href="#contato">Contato</a>
-        <a href="politica-de-privacidade.html">Política de Privacidade</a>
+        <a href="politica-de-privacidade.html">Privacidade</a>
+        <span class="lang" role="group" aria-label="Idioma">
+          <span aria-current="true">PT</span><a href="en/" lang="en" hreflang="en" title="Read this site in English">EN</a>
+        </span>
       </nav>
     </div>
   </header>
 
-  <main class="wrap">
-    <div class="hero">
-      <span class="badge">Versão local em testes</span>
-      <h1>Divulgação organizada de ofertas de marketplaces</h1>
-      <p class="lead">O Variedades AutoPublisher é um projeto pessoal para apoiar a divulgação de produtos de marketplaces por meio de marketing de afiliados, com publicação revisada pelo proprietário e uso exclusivo das integrações oficiais de cada plataforma.</p>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <span class="badge">Ferramenta pessoal · uso exclusivo do proprietário</span>
+        <h1>Divulgação de ofertas com seleção inteligente e aprovação individual</h1>
+        <p class="lead">O Variedades AutoPublisher é um painel que roda no computador do proprietário. Ele busca produtos pela API oficial de afiliados da Shopee, ajuda a escolher os melhores e prepara rascunhos de publicações — que só avançam depois que o proprietário revisa e aprova cada um.</p>
+        <div class="cta">
+          <a class="btn" href="#como-funciona">Ver como funciona</a>
+          <a class="btn ghost" href="politica-de-privacidade.html">Política de Privacidade</a>
+        </div>
+      </div>
+      <aside class="glance" aria-label="Situação atual">
+        <h2>Situação atual</h2>
+        <ul>
+          <li><span class="status on">Ativo</span><span>Integração oficial com a API de Afiliados da Shopee</span></li>
+          <li><span class="status on">Ativo</span><span>Seleção inteligente, rascunhos e fila de aprovação</span></li>
+          <li><span class="status on">Ativo</span><span>Agendamento local (apenas reserva horários)</span></li>
+          <li><span class="status off">Planejado</span><span>Publicação no Pinterest via OAuth e API oficial — ainda não ativa</span></li>
+        </ul>
+      </aside>
     </div>
+  </div>
 
+  <main id="conteudo" class="wrap">
     <section id="sobre">
-      <h2>Sobre o projeto</h2>
-      <p>O aplicativo é destinado ao <strong>uso exclusivo de seu proprietário</strong>. Ele não é oferecido ao público, não aceita cadastro de outras pessoas e atuará apenas nas contas do próprio proprietário.</p>
-      <p>A integração com o Pinterest utilizará a <strong>autenticação oficial OAuth</strong> e a API oficial da plataforma. O aplicativo não solicitará nem armazenará a senha de nenhuma conta.</p>
-      <div class="note">O conteúdo comercial divulgado pelo projeto poderá conter <strong>links de afiliados</strong> (por exemplo, do programa de afiliados da Shopee). Quando alguém compra por um desses links, o proprietário pode receber uma comissão, sem custo adicional para o comprador.</div>
+      <p class="eyebrow">Sobre</p>
+      <h2>Para que serve e para quem</h2>
+      <p class="intro">O aplicativo apoia uma atividade comercial pequena e pessoal: o marketing de afiliados de produtos de marketplaces, começando pela Shopee.</p>
+      <div class="split">
+        <div>
+          <h3>Finalidade comercial</h3>
+          <p>O objetivo é divulgar produtos de marketplaces por meio de links de afiliados do próprio proprietário. O painel organiza o trabalho que antes era manual: encontrar produtos com boa avaliação, conferir preço e comissão, gerar o link oficial e montar o texto da publicação.</p>
+        </div>
+        <div>
+          <h3>Uso exclusivo do proprietário</h3>
+          <p>O aplicativo <strong>não é oferecido ao público</strong>: não há cadastro de outras pessoas, contas de terceiros nem serviço para clientes. Ele roda apenas no computador do proprietário, responde só em <code>localhost</code> e atua somente nas contas do próprio proprietário.</p>
+        </div>
+      </div>
+      <div class="note"><strong>Responsável:</strong> Jhimy Nattan de Souza. Projeto independente, sem vínculo com o Pinterest, a Shopee ou outros marketplaces mencionados.</div>
     </section>
 
-    <section id="estado">
-      <h2>Como funciona a versão local</h2>
-      <ul class="checks">
-        <li>O proprietário importa o catálogo da Shopee, filtra as ofertas e escolhe os produtos que deseja divulgar.</li>
-        <li>Na fila de revisão, ele pode conferir a imagem e o link de afiliado, editar o título e a descrição e aprovar ou rejeitar cada rascunho.</li>
-        <li>Os horários ficam registrados apenas no computador. A integração com o Pinterest ainda não está ativa e o aplicativo não publica Pins.</li>
-        <li>Consulte a <a href="politica-de-privacidade.html">Política de Privacidade</a> para saber como o aplicativo tratará os dados da conta quando a integração estiver ativa.</li>
-      </ul>
-    </section>
-
-    <section id="fases">
-      <h2>Fases do projeto</h2>
-      <div class="grid">
-        <article class="card">
-          <span class="status now">Fase 1 · em preparação</span>
-          <h3>Pinterest</h3>
-          <p>Publicação de Pins de produtos na conta comercial do proprietário, via OAuth e API oficial. Cada publicação será escolhida e aprovada pelo proprietário.</p>
-        </article>
-        <article class="card">
-          <span class="status">Fase 2 · planejada</span>
-          <h3>Telegram</h3>
-          <p>Divulgação de ofertas em canal próprio do Telegram, usando a API oficial de bots.</p>
-        </article>
-        <article class="card">
-          <span class="status">Fase 3 · planejada</span>
-          <h3>Site de ofertas</h3>
-          <p>Site próprio reunindo ofertas selecionadas, com identificação clara dos links de afiliados.</p>
-        </article>
+    <section id="situacao">
+      <p class="eyebrow">Transparência</p>
+      <h2>O que existe hoje e o que ainda é plano</h2>
+      <p class="intro">Separamos com clareza o que já funciona do que está apenas planejado.</p>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Recurso</th><th>Situação</th><th>Observação</th></tr></thead>
+          <tbody>
+            <tr><td>Importação do catálogo da Shopee (arquivos oficiais de feed)</td><td><span class="status on">Ativo</span></td><td>Dados guardados em um banco local, no computador do proprietário.</td></tr>
+            <tr><td>API de Afiliados da Shopee (consulta de ofertas e geração de links)</td><td><span class="status on">Ativo</span></td><td>Autenticação oficial da Shopee, com limites de uso próprios.</td></tr>
+            <tr><td>Seleção inteligente (nichos, filtros e nota comercial)</td><td><span class="status on">Ativo</span></td><td>Regras transparentes e editáveis; sem inteligência artificial.</td></tr>
+            <tr><td>Rascunhos de publicação</td><td><span class="status on">Ativo</span></td><td>Textos por modelo fixo, com aviso de publicidade.</td></tr>
+            <tr><td>Revisão e aprovação individual</td><td><span class="status on">Ativo</span></td><td>Nada avança sem a escolha explícita do proprietário.</td></tr>
+            <tr><td>Agendamento local</td><td><span class="status on">Ativo</span></td><td>Apenas reserva data e horário no painel; não envia nada a nenhuma rede.</td></tr>
+            <tr><td>Publicação no Pinterest pela API oficial (OAuth)</td><td><span class="status off">Planejado</span></td><td>Ainda não existe. O acesso à API não foi concedido ao aplicativo.</td></tr>
+            <tr><td>Revalidação de preço e oferta na API antes de publicar</td><td><span class="status off">Planejado</span></td><td>Será implementada junto com a publicação.</td></tr>
+            <tr><td>Apoio de IA na preparação de textos</td><td><span class="status off">Planejado</span></td><td>Não implementado. Ver a <a href="politica-de-privacidade.html#ia">Política de Privacidade</a>.</td></tr>
+            <tr><td>Telegram e site próprio de ofertas</td><td><span class="status off">Planejado</span></td><td>Sem prazo definido.</td></tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
-    <section id="principios">
-      <h2>Compromissos</h2>
+    <section id="como-funciona">
+      <p class="eyebrow">Como funciona</p>
+      <h2>Do catálogo à aprovação, em cinco passos</h2>
+      <p class="intro">Este é o fluxo real do painel, como está implementado hoje. O último passo, tracejado, ainda é plano.</p>
+      <ol class="steps">
+        <li><h3>Catálogo e API da Shopee</h3><p>Produtos entram pelos feeds oficiais e são atualizados pela API de Afiliados.</p></li>
+        <li><h3>Seleção inteligente</h3><p>Nichos, filtros e uma nota comercial apontam os produtos mais promissores.</p></li>
+        <li><h3>Rascunho</h3><p>O painel monta título, descrição e link oficial de afiliado, com aviso de publicidade.</p></li>
+        <li><h3>Revisão e aprovação</h3><p>O proprietário confere cada rascunho e aprova ou rejeita, um a um.</p></li>
+        <li><h3>Agendamento local</h3><p>Os aprovados recebem data e horário reservados no painel.</p></li>
+        <li class="planned"><h3>Pinterest <span class="status off">Planejado</span></h3><p>Publicação via OAuth e API oficial, somente após acesso concedido.</p></li>
+      </ol>
+
+      <div style="margin-top:28px">
+        <div class="detail">
+          <h3>Integração oficial com a Shopee</h3>
+          <div>
+            <p>O painel usa a <strong>API de Afiliados da Shopee</strong>, com as credenciais do próprio proprietário, guardadas apenas em um arquivo local. Com ela, atualiza preço, desconto, vendas, avaliação e comissão estimada dos produtos e gera os links curtos oficiais de afiliado.</p>
+            <ul class="checks">
+              <li>Cada link gerado é conferido: só é validado se o destino final for o produto esperado.</li>
+              <li>Uma publicação só pode ser programada com link de afiliado validado.</li>
+              <li>Há limite interno de chamadas por hora e por dia, abaixo do limite oficial.</li>
+              <li>Não há raspagem de páginas: os dados vêm dos feeds e da API oficiais.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="detail">
+          <h3>Seleção inteligente de produtos</h3>
+          <div>
+            <p>Os produtos são classificados em nichos configuráveis (casa e organização, decoração, cozinha, cama, mesa e banho, mesa posta e festas). Filtros iniciais exigem boa avaliação, volume mínimo de vendas, comissão mínima, imagem e oferta vigente. Depois, uma <strong>nota comercial de 60 pontos</strong> pondera comissão, vendas, avaliação, preço e desconto — cada componente aparece detalhado.</p>
+            <ul class="checks">
+              <li>A consulta à API é feita em lotes limitados e só começa depois de confirmada pelo proprietário.</li>
+              <li>Dado ausente aparece como «pendente», nunca como zero; dado antigo é marcado como vencido.</li>
+              <li>«Elegível» significa apenas que cumpre os filtros comerciais. Não é aprovação.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="detail">
+          <h3>Preparação de rascunhos</h3>
+          <div>
+            <p>Para cada produto escolhido, o painel cria um rascunho com título, descrição, imagem e link. Hoje os textos vêm de um <strong>modelo fixo, sem inteligência artificial</strong>, e já incluem o aviso «Publicidade: contém link de afiliado».</p>
+          </div>
+        </div>
+        <div class="detail">
+          <h3>Revisão e aprovação individual</h3>
+          <div>
+            <p>Todo rascunho nasce «aguardando aprovação». O proprietário pode editar o texto, conferir o destino e aprovar ou rejeitar. Para aprovar vários de uma vez, é preciso marcar «Revisei este Pin» em cada um. Editar algo já aprovado o devolve para nova aprovação.</p>
+          </div>
+        </div>
+        <div class="detail">
+          <h3>Agendamento local</h3>
+          <div>
+            <p>Os rascunhos aprovados, com link validado, podem receber data e horário dentro das preferências do proprietário (publicações por dia e janela de horário). <strong>Hoje isso apenas reserva horários no painel</strong>: nenhum processo envia conteúdo a uma rede na hora marcada.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="demonstracao">
+      <p class="eyebrow">Demonstração visual</p>
+      <h2>O painel por dentro</h2>
+      <p class="intro">As imagens abaixo são capturas do painel real rodando com <strong>dados fictícios de exemplo</strong>: produtos, lojas, preços, imagens e links são inventados para esta demonstração e identificados como tal. Nenhum dado, credencial ou link real do proprietário aparece aqui.</p>
+      <div class="shots">
+        <figure class="wide">
+          <div class="frame"><img src="assets/img/demo-fila-revisao.png" width="1280" height="960" loading="lazy" alt="Tela Fila de publicações do painel, aba Aguardando aprovação, com dois rascunhos de exemplo, cada um com imagem ilustrativa, texto com aviso de publicidade, link de afiliado validado e botões Aprovar e Rejeitar."></div>
+          <figcaption><strong>Revisão e aprovação individual</strong>Cada rascunho mostra texto, preço, aviso de publicidade e o status do link. O proprietário aprova ou rejeita um a um. A tela informa que nada é enviado ao Pinterest.</figcaption>
+        </figure>
+        <figure>
+          <div class="frame"><img src="assets/img/demo-selecao-ranking.png" width="1280" height="1330" loading="lazy" alt="Tela Seleção inteligente com indicadores, filtros e tabela de produtos de exemplo ordenados por nota comercial, com nicho, loja e preço."></div>
+          <figcaption><strong>Seleção inteligente</strong>Ranking com nichos, filtros e situação de cada produto. Enviar à fila apenas cria um item «aguardando aprovação».</figcaption>
+        </figure>
+        <figure>
+          <div class="frame"><img src="assets/img/demo-selecao-nota.png" width="980" height="800" loading="lazy" alt="Detalhe da composição da nota comercial de um produto de exemplo, com pontos por componente: comissão, vendas, avaliação, preço e desconto."></div>
+          <figcaption><strong>Nota comercial explicada</strong>Cada ponto tem origem visível. Os 40 pontos restantes seguem como «não avaliado (etapa futura)», sem dados inventados.</figcaption>
+        </figure>
+        <figure>
+          <div class="frame"><img src="assets/img/demo-agendamento.png" width="1280" height="900" loading="lazy" alt="Aba Programada da fila de publicações, com um rascunho de exemplo com data e horário reservados."></div>
+          <figcaption><strong>Agendamento local</strong>Data e horário reservados no painel para rascunhos aprovados. É só um registro local.</figcaption>
+        </figure>
+        <figure class="phone">
+          <div class="frame"><img src="assets/img/demo-celular.png" width="390" height="1000" loading="lazy" alt="Fila de publicações vista em tela de celular, com um rascunho de exemplo."></div>
+          <figcaption><strong>Também no celular</strong>O painel se adapta a telas pequenas quando acessado no próprio computador do proprietário.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="pinterest">
+      <p class="eyebrow">Pinterest</p>
+      <h2>Integração planejada, não ativa</h2>
+      <p class="intro">A publicação de Pins na conta comercial do proprietário é o próximo passo do projeto, mas <strong>ainda não está implementada</strong> e o acesso à API do Pinterest ainda não foi concedido ao aplicativo. Hoje nenhum conteúdo é publicado no Pinterest pelo painel.</p>
+      <div class="grid">
+        <article class="card">
+          <span class="status off">Planejado</span>
+          <h3>OAuth e API oficial</h3>
+          <p>A conexão usará somente a autenticação oficial OAuth 2.0 do Pinterest. O aplicativo nunca pedirá nem guardará a senha ou cookies de sessão. Escopos previstos: <code>user_accounts:read</code>, <code>boards:read</code>, <code>pins:read</code> e <code>pins:write</code>.</p>
+        </article>
+        <article class="card">
+          <span class="status off">Planejado</span>
+          <h3>Cada Pin escolhido e aprovado</h3>
+          <p>Nenhum Pin será criado sem que o proprietário o tenha escolhido e aprovado individualmente. Sem seguir contas, comentar, enviar mensagens, salvar Pins de terceiros ou ações automáticas em massa.</p>
+        </article>
+        <article class="card">
+          <span class="status off">Planejado</span>
+          <h3>Sem guardar dados do Pinterest</h3>
+          <p>Informações obtidas pela API serão consultadas sob demanda e não serão copiadas para um banco de dados. Elas não serão usadas para treinar modelos de IA nem compartilhadas com terceiros.</p>
+        </article>
+      </div>
+      <div class="note warn"><strong>Integração nativa Pinterest/Shopee — assunto separado.</strong> O proprietário também vinculou, dentro das próprias plataformas, a conta do Pinterest ao programa de afiliados da Shopee. Esse vínculo é gerenciado pelas plataformas, <strong>não usa a API do Pinterest deste aplicativo</strong> e não dá ao painel acesso a dados nem permissão para publicar no Pinterest.</div>
+      <p>Os detalhes de dados, retenção, exclusão e revogação estão na <a href="politica-de-privacidade.html">Política de Privacidade</a>.</p>
+    </section>
+
+    <section id="afiliados">
+      <p class="eyebrow">Transparência</p>
+      <h2>Links de afiliados</h2>
+      <p>O conteúdo preparado pelo projeto é comercial e contém <strong>links de afiliados</strong> do programa de afiliados da Shopee. Quando alguém compra por um desses links, o proprietário pode receber uma comissão, <strong>sem custo adicional para o comprador</strong>.</p>
+      <p>Por isso, os textos gerados pelo painel já trazem o aviso «Publicidade: contém link de afiliado» e a hashtag <code>#publi</code>. Preços e ofertas podem mudar; o texto avisa que o preço está sujeito a alteração, e a revalidação pela API antes de publicar está prevista.</p>
+    </section>
+
+    <section id="compromissos">
+      <p class="eyebrow">Compromissos</p>
+      <h2>Como o projeto se comporta</h2>
       <ul class="checks">
-        <li>Uso apenas de APIs e autenticação oficiais das plataformas.</li>
-        <li>Nenhuma ação em nome do usuário sem escolha explícita do proprietário; sem spam nem engajamento artificial.</li>
-        <li>Mínimo de dados necessários, sem venda ou compartilhamento com terceiros.</li>
-        <li>Transparência sobre links de afiliados e conteúdo comercial.</li>
-        <li>Credenciais e chaves de acesso mantidas em sigilo, fora de repositórios públicos.</li>
+        <li>Uso apenas de APIs, feeds e autenticação oficiais das plataformas; sem raspagem de dados.</li>
+        <li>Nenhuma ação sem escolha e aprovação explícitas do proprietário; sem spam nem engajamento artificial.</li>
+        <li>Dados mínimos, mantidos no computador do proprietário; sem venda nem compartilhamento com terceiros.</li>
+        <li>Credenciais e chaves de acesso em arquivo local, nunca em repositório público.</li>
+        <li>Este site não usa cookies, rastreadores, análises de acesso nem recursos de terceiros.</li>
       </ul>
-      <p>O Variedades AutoPublisher é um projeto independente e não é afiliado, patrocinado ou endossado pelo Pinterest, pela Shopee ou por outros marketplaces mencionados.</p>
     </section>
 
     <section id="contato">
-      <h2>Contato</h2>
-      <p>Responsável: Variedades AutoPublisher<br>
-      E-mail: <a href="mailto:jhimynattan@hotmail.com">jhimynattan@hotmail.com</a></p>
+      <p class="eyebrow">Contato</p>
+      <h2>Responsável e contato</h2>
+      <div class="contact">
+        <p><strong>Responsável:</strong> Jhimy Nattan de Souza</p>
+        <p><strong>Projeto:</strong> Variedades AutoPublisher</p>
+        <p><strong>E-mail:</strong> <a href="mailto:jhimynattan@hotmail.com">jhimynattan@hotmail.com</a></p>
+        <p><a href="politica-de-privacidade.html">Política de Privacidade</a></p>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
-      <span>© 2026 Variedades AutoPublisher</span>
-      <a href="politica-de-privacidade.html">Política de Privacidade</a>
+      <div class="links">
+        <a href="politica-de-privacidade.html">Política de Privacidade</a>
+        <a href="en/" lang="en" hreflang="en">English version</a>
+        <a href="mailto:jhimynattan@hotmail.com">Contato</a>
+      </div>
+      <p>© 2026 Variedades AutoPublisher — Jhimy Nattan de Souza. Projeto independente; não é afiliado, patrocinado ou endossado pelo Pinterest, pela Shopee ou por outros marketplaces mencionados. Nomes de marcas pertencem aos seus titulares.</p>
     </div>
   </footer>
 </body>

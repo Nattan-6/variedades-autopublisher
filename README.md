@@ -1,49 +1,50 @@
-# Variedades AutoPublisher
+# Variedades AutoPublisher — site público
 
-Sistema de automação de marketing de afiliados para marketplaces, de **uso exclusivo do proprietário**.
+Site institucional e Política de Privacidade do **Variedades AutoPublisher**, painel local de apoio ao marketing de afiliados, de **uso exclusivo do proprietário**. Responsável: Jhimy Nattan de Souza.
 
-## Objetivo
+> O aplicativo em si fica em um repositório privado. Este repositório contém apenas as páginas públicas.
 
-Apoiar a divulgação de produtos de marketplaces (como a Shopee) por meio de links de afiliados, usando apenas integrações e autenticação oficiais de cada plataforma e com publicação aprovada pelo proprietário.
+## Endereços publicados (GitHub Pages)
 
-## Estado atual
+| Página | Português (endereços originais, preservados) | English |
+|--------|------|---------|
+| Institucional | https://nattan-6.github.io/variedades-autopublisher/ | https://nattan-6.github.io/variedades-autopublisher/en/ |
+| Política de Privacidade | https://nattan-6.github.io/variedades-autopublisher/politica-de-privacidade.html | https://nattan-6.github.io/variedades-autopublisher/en/privacy-policy.html |
 
-- Este repositório contém, por enquanto, **apenas documentação e páginas institucionais**.
-- O sistema de automação **ainda não foi desenvolvido**; nada é publicado automaticamente.
-- As páginas abaixo foram publicadas para o pedido de acesso à API oficial do Pinterest:
-  - Página institucional: https://nattan-6.github.io/variedades-autopublisher/
-  - Política de Privacidade: https://nattan-6.github.io/variedades-autopublisher/politica-de-privacidade.html
+Os endereços em português não mudam, para não invalidar os links já cadastrados em plataformas externas.
 
-## Fases
+## Estado do projeto (resumo fiel ao site)
 
-| Fase | Canal | Situação |
-|------|-------|----------|
-| 1 | Pinterest — publicação de Pins na conta comercial do proprietário, via OAuth e API oficial | Em preparação (aguardando acesso à API) |
-| 2 | Telegram — divulgação de ofertas em canal próprio | Planejada |
-| 3 | Site próprio de ofertas | Planejada |
-
-## Princípios
-
-- Uso exclusivo do proprietário; sem cadastro de terceiros.
-- Autenticação oficial OAuth 2.0, com os escopos mínimos necessários.
-- Cada publicação é escolhida e aprovada pelo proprietário; sem spam ou engajamento artificial.
-- Dados mínimos, sem venda ou compartilhamento com terceiros.
-- Conteúdo comercial pode conter **links de afiliados**, sempre identificados.
-- Senhas, tokens, chaves de API e credenciais **nunca** são versionados neste repositório.
+- **Ativo:** importação do catálogo da Shopee, API oficial de Afiliados da Shopee, seleção inteligente de produtos, rascunhos, revisão e aprovação individual, agendamento local (apenas reserva horários).
+- **Planejado, não implementado:** publicação no Pinterest via OAuth e API oficial (acesso à API ainda não concedido), revalidação pela API antes de publicar, uso de IA na preparação de textos, Telegram e site de ofertas.
 
 ## Estrutura
 
 ```
-index.html                    Página institucional
-politica-de-privacidade.html  Política de Privacidade
-style.css                     Estilos das páginas
+index.html                    Página institucional (PT-BR)
+politica-de-privacidade.html  Política de Privacidade (PT-BR)
+en/index.html                 Institutional page (EN)
+en/privacy-policy.html        Privacy Policy (EN)
+style.css                     Estilos compartilhados (sem fontes ou scripts externos)
+assets/img/                   Capturas do painel com DADOS FICTÍCIOS
 README.md                     Este arquivo
 ```
 
-As páginas são servidas pelo GitHub Pages a partir da branch `main`.
+Sem scripts, sem cookies, sem analytics e sem recursos de terceiros. Funciona no GitHub Pages sem etapa de build.
+
+## Imagens de demonstração
+
+As imagens em `assets/img/` foram geradas a partir de uma **cópia** do painel rodando com um banco 100% fictício (produtos, lojas, preços, imagens e links inventados e identificados como exemplo). Nenhuma imagem contém dados, credenciais, links rastreados ou caminhos reais. **Não substitua por capturas do painel real.**
+
+## Princípios
+
+- Uso exclusivo do proprietário; sem cadastro de terceiros.
+- Somente APIs, feeds e autenticação oficiais; cada publicação é escolhida e aprovada individualmente.
+- Links de afiliados sempre identificados.
+- Senhas, tokens, chaves de API e credenciais **nunca** são versionados neste repositório.
 
 ## Contato
 
-Variedades AutoPublisher — jhimynattan@hotmail.com
+Jhimy Nattan de Souza — jhimynattan@hotmail.com
 
 Projeto independente, sem vínculo com o Pinterest, a Shopee ou outros marketplaces mencionados.
