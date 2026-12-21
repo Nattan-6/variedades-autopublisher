@@ -79,7 +79,7 @@
         <li>gera links curtos de afiliado, com identificadores de rastreamento do próprio proprietário, e confere se o destino final é o produto esperado;</li>
         <li>mantém um registro das chamadas feitas à API (data, tipo e resultado), sem as credenciais, para respeitar os limites de uso.</li>
       </ul>
-      <p><strong>Onde ficam os dados:</strong> em um banco de dados local (SQLite) no computador do proprietário, fora de qualquer repositório público. As credenciais da Shopee ficam em um arquivo local de configuração, que nunca é versionado nem exibido nas telas ou nos registros. O painel só responde nesse computador e a coleta de estatísticas de uso do software de interface está desativada.</p>
+      <p><strong>Onde ficam os dados:</strong> em um banco de dados local (SQLite) no computador do proprietário, fora de qualquer repositório público. A chave secreta e as demais credenciais da Shopee ficam em um arquivo local de configuração, que nunca é versionado nem exibido nas telas ou nos registros. <strong>O banco de dados e suas cópias não contêm a chave secreta nem tokens.</strong> Contêm apenas o identificador de afiliado da Shopee, gravado no registro de rastreamento dos links gerados; é o mesmo identificador que consta nos links de afiliado públicos. O painel só responde nesse computador e a coleta de estatísticas de uso do software de interface está desativada.</p>
       <p>Esses dados são <strong>dados comerciais de produtos</strong>, obtidos pelo proprietário por meio de seu cadastro no programa de afiliados da Shopee e tratados conforme as regras desse programa. Não são dados do Pinterest. O aplicativo não coleta nem armazena dados de compradores.</p>
     </section>
 
@@ -176,7 +176,7 @@
     <section id="exclusao">
       <h2>10. Exclusão de dados</h2>
       <p>Como os dados ficam no computador do proprietário, ele pode apagá-los a qualquer momento removendo o banco local.</p>
-      <p>Existem também <strong>cópias de segurança locais do banco de dados</strong>, feitas em momentos pontuais (por exemplo, antes de atualizações do aplicativo) e guardadas no mesmo computador. Elas contêm os mesmos dados comerciais do banco (catálogo da Shopee, links e fila de rascunhos), mas não as credenciais. <strong>Não há rotina automática de exclusão dessas cópias</strong>: a exclusão dos dados deve considerar também esses arquivos, que precisam ser removidos manualmente, conforme aplicável.</p>
+      <p>Existem também <strong>cópias de segurança locais do banco de dados</strong>, feitas em momentos pontuais (por exemplo, antes de atualizações do aplicativo) e guardadas no mesmo computador. Elas contêm os mesmos dados comerciais do banco (catálogo da Shopee, links e fila de rascunhos), mas não a chave secreta nem tokens; contêm apenas o identificador de afiliado da Shopee, que também consta nos links públicos. <strong>Não há rotina automática de exclusão dessas cópias</strong>: a exclusão dos dados deve considerar também esses arquivos, que precisam ser removidos manualmente, conforme aplicável.</p>
       <p>Como nenhuma informação do Pinterest é obtida hoje, nenhuma cópia de segurança existente contém dados do Pinterest. Quando a integração existir, esta política será atualizada e as cópias de segurança e os demais locais onde estiverem tokens ou dados do Pinterest serão considerados na exclusão. Se algum dado do Pinterest vier a estar em posse do aplicativo, ele será excluído, incluindo cópias e derivados, sem demora injustificada e nos prazos exigidos pelos Termos para Desenvolvedores do Pinterest — em especial quando o acesso for revogado, a conta for excluída, o Pinterest solicitar ou os dados deixarem de ser necessários.</p>
       <p>Pedidos de exclusão ou de informações sobre esta política podem ser enviados a <a href="mailto:jhimynattan@hotmail.com">jhimynattan@hotmail.com</a> e serão atendidos conforme os prazos e procedimentos previstos na legislação aplicável, incluindo a LGPD, quando aplicável.</p>
       <p>Conteúdos que venham a ser publicados no Pinterest permanecem na conta do proprietário e podem ser apagados diretamente pela plataforma.</p>
@@ -187,7 +187,7 @@
       <ul>
         <li>Autenticação apenas pelos fluxos oficiais das plataformas (assinatura da API da Shopee e, futuramente, OAuth 2.0 do Pinterest, com os escopos mínimos).</li>
         <li>Comunicação com as APIs por conexão criptografada (HTTPS).</li>
-        <li>Credenciais, chaves e tokens em arquivo local de acesso restrito ao proprietário, <strong>nunca</strong> em repositórios públicos, no código publicado ou nas telas e registros.</li>
+        <li>A chave secreta, demais chaves e tokens em arquivo local de acesso restrito ao proprietário, <strong>nunca</strong> em repositórios públicos, no código publicado, nas telas e registros nem no banco de dados. O banco guarda somente o identificador de afiliado da Shopee, que também aparece nos links públicos.</li>
         <li>O painel responde apenas no próprio computador (<code>localhost</code>) e não há contas de terceiros.</li>
       </ul>
       <p>Nenhum sistema é totalmente imune a falhas. Em caso de incidente que afete credenciais, elas serão revogadas e substituídas. Se um incidente envolver dados pessoais contidos em dados do Pinterest, o Pinterest será notificado conforme exigem os Termos para Desenvolvedores.</p>
@@ -228,7 +228,7 @@
     <section id="alteracoes">
       <h2>16. Alterações desta política</h2>
       <p>Esta política será atualizada sempre que funcionalidades forem implementadas ou alteradas — em especial antes de ativar a integração com o Pinterest ou o uso de IA. A data da última atualização aparece no início da página.</p>
-      <p><strong>Histórico:</strong> em 20 de dezembro de 2026 a política foi revisada para refletir a integração já ativa com a Shopee, separar a integração planejada com a API do Pinterest da integração nativa, retirar a previsão de guardar identificadores de Pins, prever consulta sob demanda e tratar do uso futuro de IA. Em 21 de dezembro de 2026, foram feitos ajustes de consistência: prazos de atendimento conforme a legislação aplicável, validade e revalidação das ofertas, relação com a Shopee, tokens do fluxo OAuth, cópias de segurança locais e compromissos editoriais.</p>
+      <p><strong>Histórico:</strong> em 20 de dezembro de 2026 a política foi revisada para refletir a integração já ativa com a Shopee, separar a integração planejada com a API do Pinterest da integração nativa, retirar a previsão de guardar identificadores de Pins, prever consulta sob demanda e tratar do uso futuro de IA. Em 21 de dezembro de 2026, foram feitos ajustes de consistência: prazos de atendimento conforme a legislação aplicável, validade e revalidação das ofertas, relação com a Shopee, tokens do fluxo OAuth, cópias de segurança locais e compromissos editoriais, além do esclarecimento de que o banco e as cópias guardam o identificador de afiliado da Shopee, mas não a chave secreta nem tokens.</p>
     </section>
 
     <section id="contato">

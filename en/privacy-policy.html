@@ -79,7 +79,7 @@
         <li>generates short affiliate links, with the owner's own tracking identifiers, and checks that the final destination is the expected product;</li>
         <li>keeps a record of the calls made to the API (date, type and result), without credentials, in order to respect usage limits.</li>
       </ul>
-      <p><strong>Where the data lives:</strong> in a local database (SQLite) on the owner's computer, outside any public repository. The Shopee credentials sit in a local configuration file that is never versioned and never shown on screens or in logs. The dashboard answers only on that computer, and usage-statistics collection by the interface software is turned off.</p>
+      <p><strong>Where the data lives:</strong> in a local database (SQLite) on the owner's computer, outside any public repository. The Shopee secret key and other credentials sit in a local configuration file that is never versioned and never shown on screens or in logs. <strong>The database and its backups do not contain the secret key or any tokens.</strong> They contain only the Shopee affiliate identifier, stored in the tracking record of generated links; it is the same identifier that appears in public affiliate links. The dashboard answers only on that computer, and usage-statistics collection by the interface software is turned off.</p>
       <p>This is <strong>commercial product data</strong>, obtained by the owner through their Shopee affiliate registration and handled under that program's rules. It is not Pinterest data. The application does not collect or store buyer data.</p>
     </section>
 
@@ -176,7 +176,7 @@
     <section id="deletion">
       <h2>10. Data deletion</h2>
       <p>Because the data sits on the owner's computer, the owner can delete it at any time by removing the local database.</p>
-      <p>There are also <strong>local backups of the database</strong>, made at specific moments (for example, before application updates) and kept on the same computer. They contain the same commercial data as the database (Shopee catalog, links and draft queue) but not the credentials. <strong>There is no automatic routine to delete these copies</strong>: deleting data must also take these files into account, and they have to be removed manually, as applicable.</p>
+      <p>There are also <strong>local backups of the database</strong>, made at specific moments (for example, before application updates) and kept on the same computer. They contain the same commercial data as the database (Shopee catalog, links and draft queue) but not the secret key or any tokens; they contain only the Shopee affiliate identifier, which also appears in public links. <strong>There is no automatic routine to delete these copies</strong>: deleting data must also take these files into account, and they have to be removed manually, as applicable.</p>
       <p>Since no Pinterest information is obtained today, no existing backup contains Pinterest data. When the integration exists, this policy will be updated and backups and any other places holding Pinterest tokens or data will be taken into account for deletion. If any Pinterest data ever comes into the application's possession, it will be deleted, including copies and derivatives, without undue delay and within the deadlines required by the Pinterest Developer and API Terms — in particular when access is revoked, the account is deleted, Pinterest asks for it, or the data is no longer needed.</p>
       <p>Requests for deletion or for information about this policy can be sent to <a href="mailto:jhimynattan@hotmail.com">jhimynattan@hotmail.com</a> and will be handled according to the deadlines and procedures set by the applicable legislation, including the LGPD, where applicable.</p>
       <p>Content that may be published on Pinterest remains on the owner's account and can be deleted directly on the platform.</p>
@@ -187,7 +187,7 @@
       <ul>
         <li>Authentication only through the platforms' official flows (Shopee API signature and, in the future, Pinterest OAuth 2.0 with minimal scopes).</li>
         <li>Communication with the APIs over encrypted connections (HTTPS).</li>
-        <li>Credentials, keys and tokens in a local file with access restricted to the owner, <strong>never</strong> in public repositories, in published code, or on screens and logs.</li>
+        <li>The secret key, other keys and tokens in a local file with access restricted to the owner, <strong>never</strong> in public repositories, in published code, on screens and logs, or in the database. The database stores only the Shopee affiliate identifier, which also appears in public links.</li>
         <li>The dashboard answers only on the owner's own computer (<code>localhost</code>) and there are no third-party accounts.</li>
       </ul>
       <p>No system is completely immune to failure. In case of an incident affecting credentials, they will be revoked and replaced. If an incident involves personal data contained in Pinterest data, Pinterest will be notified as the Developer Terms require.</p>
@@ -228,7 +228,7 @@
     <section id="changes">
       <h2>16. Changes to this policy</h2>
       <p>This policy will be updated whenever features are implemented or changed — in particular before the Pinterest integration or any use of AI is turned on. The date of the latest update appears at the top of the page.</p>
-      <p><strong>History:</strong> on December 20, 2026 the policy was revised to reflect the already-active Shopee integration, to separate the planned Pinterest API integration from the native integration, to remove the plan to keep Pin identifiers, to provide for on-demand lookup and to address possible future AI use. On December 21, 2026, consistency adjustments were made: response times according to the applicable legislation, validity and re-validation of offers, relationship with Shopee, OAuth flow tokens, local backups and editorial commitments.</p>
+      <p><strong>History:</strong> on December 20, 2026 the policy was revised to reflect the already-active Shopee integration, to separate the planned Pinterest API integration from the native integration, to remove the plan to keep Pin identifiers, to provide for on-demand lookup and to address possible future AI use. On December 21, 2026, consistency adjustments were made: response times according to the applicable legislation, validity and re-validation of offers, relationship with Shopee, OAuth flow tokens, local backups and editorial commitments, plus the clarification that the database and backups hold the Shopee affiliate identifier but not the secret key or any tokens.</p>
     </section>
 
     <section id="contact">
