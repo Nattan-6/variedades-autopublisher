@@ -29,7 +29,7 @@
 
   <main id="content" class="wrap doc">
     <h1>Privacy Policy</h1>
-    <p class="meta">Variedades AutoPublisher · Effective from December 16, 2026 · Last updated: December 20, 2026 · <a href="../politica-de-privacidade.html" lang="pt-BR" hreflang="pt-BR">Ler em português</a></p>
+    <p class="meta">Variedades AutoPublisher · Effective from December 16, 2026 · Last updated: December 21, 2026 · <a href="../politica-de-privacidade.html" lang="pt-BR" hreflang="pt-BR">Ler em português</a></p>
 
     <p>This policy explains how the <strong>Variedades AutoPublisher</strong> application (the “application”) handles data today and how it intends to handle data if it integrates with Pinterest. It takes into account the Pinterest Developer Guidelines and Developer and API Terms of Service, and Brazil's General Data Protection Law (Law No. 13,709/2018 — LGPD). The Portuguese version is the original; this English version is provided for convenience.</p>
 
@@ -85,10 +85,10 @@
 
     <section id="pinterest">
       <h2>3. Planned integration: Pinterest API</h2>
-      <div class="note warn"><strong>Not implemented.</strong> The application does not connect to Pinterest yet. API access has not been granted, and no Pinterest data is obtained, stored or processed today. What follows describes how the integration will work if and when access is granted.</div>
+      <div class="note warn"><strong>Not implemented.</strong> The application does not connect to Pinterest yet. API access has not been granted, and no Pinterest data is obtained, stored or processed today. What follows describes how the integration will work if and when access is granted. Using the API depends on Pinterest's approval, and material changes to the integration will be submitted for a new review, as the Developer Terms require.</div>
 
       <h3>Authentication (OAuth)</h3>
-      <p>The connection will use only Pinterest's <strong>official OAuth 2.0 authentication</strong>: the owner will be taken to Pinterest's authorization screen, will choose whether to grant the permissions, and the application will receive only access tokens. The application will not ask for or store Pinterest passwords or session cookies, and will not replace Pinterest's consent mechanism with its own.</p>
+      <p>The connection will use only Pinterest's <strong>official OAuth 2.0 authentication</strong>: the owner will be taken to Pinterest's authorization screen, will choose whether to grant the permissions, and the application will receive the tokens needed for the official OAuth 2.0 flow: the access token and, when Pinterest provides one, the refresh token. The application will not ask for or store Pinterest passwords or session cookies, and will not replace Pinterest's consent mechanism with its own.</p>
 
       <h3>Planned features</h3>
       <ul>
@@ -165,16 +165,20 @@
     <section id="retention">
       <h2>9. Retention</h2>
       <ul>
-        <li><strong>Shopee commercial data, links and draft queue:</strong> kept in the local database while useful to the owner's business. Offer data older than 48 hours is treated as expired and looked up again before any use.</li>
+        <li><strong>Shopee commercial data, links and draft queue:</strong> kept in the local database while useful to the owner's business. Commercial data has a configurable validity period, 48 hours by default. Expired data is identified and is no longer eligible in smart selection until the API is queried again. <strong>Mandatory re-validation through the API before any publication is a planned feature and is not yet implemented</strong>.</li>
+        <li><strong>Local database backups:</strong> kept on the owner's computer until the owner removes them. There is no automatic deletion (see section 10).</li>
         <li><strong>Shopee API call log:</strong> kept locally, without credentials, for limit control.</li>
-        <li><strong>Pinterest OAuth tokens (planned):</strong> kept only while the connection is active and deleted when access is revoked or the project ends.</li>
+        <li><strong>Pinterest OAuth tokens (planned):</strong> kept only while the connection is active and removed by the owner when access is revoked or the project ends.</li>
         <li><strong>Information obtained through the Pinterest API (planned):</strong> not stored — neither permanently nor for a fixed period, including Pin identifiers. It is fetched on demand.</li>
       </ul>
     </section>
 
     <section id="deletion">
       <h2>10. Data deletion</h2>
-      <p>Because the data sits on the owner's computer, the owner can delete it at any time by removing the local database. Pinterest tokens, when they exist, will be deleted when access is revoked. Requests for deletion or for information about this policy can be sent to <a href="mailto:jhimynattan@hotmail.com">jhimynattan@hotmail.com</a> and will be answered within 30 days.</p>
+      <p>Because the data sits on the owner's computer, the owner can delete it at any time by removing the local database.</p>
+      <p>There are also <strong>local backups of the database</strong>, made at specific moments (for example, before application updates) and kept on the same computer. They contain the same commercial data as the database (Shopee catalog, links and draft queue) but not the credentials. <strong>There is no automatic routine to delete these copies</strong>: deleting data must also take these files into account, and they have to be removed manually, as applicable.</p>
+      <p>Since no Pinterest information is obtained today, no existing backup contains Pinterest data. When the integration exists, this policy will be updated and backups and any other places holding Pinterest tokens or data will be taken into account for deletion. If any Pinterest data ever comes into the application's possession, it will be deleted, including copies and derivatives, without undue delay and within the deadlines required by the Pinterest Developer and API Terms — in particular when access is revoked, the account is deleted, Pinterest asks for it, or the data is no longer needed.</p>
+      <p>Requests for deletion or for information about this policy can be sent to <a href="mailto:jhimynattan@hotmail.com">jhimynattan@hotmail.com</a> and will be handled according to the deadlines and procedures set by the applicable legislation, including the LGPD, where applicable.</p>
       <p>Content that may be published on Pinterest remains on the owner's account and can be deleted directly on the platform.</p>
     </section>
 
@@ -186,18 +190,29 @@
         <li>Credentials, keys and tokens in a local file with access restricted to the owner, <strong>never</strong> in public repositories, in published code, or on screens and logs.</li>
         <li>The dashboard answers only on the owner's own computer (<code>localhost</code>) and there are no third-party accounts.</li>
       </ul>
-      <p>No system is completely immune to failure. In case of an incident affecting credentials, they will be revoked and replaced.</p>
+      <p>No system is completely immune to failure. In case of an incident affecting credentials, they will be revoked and replaced. If an incident involves personal data contained in Pinterest data, Pinterest will be notified as the Developer Terms require.</p>
     </section>
 
     <section id="revocation">
       <h2>12. Revoking access</h2>
-      <p>The application's access to Pinterest, when it exists, can be revoked at any time in the Pinterest account settings, in the connected-apps area. After revocation, the application stops accessing the account and stored tokens are deleted. Access to the Shopee credentials can be ended by the owner on the Shopee platform itself, and the application will stop working with them.</p>
+      <p>The application's access to Pinterest, when it exists, can be revoked at any time in the Pinterest account settings, in the connected-apps area. After revocation, the application no longer has access to the account and the stored tokens will be removed by the owner; today there is no automatic removal routine, because the integration has not been implemented yet. Access to the Shopee credentials can be ended by the owner on the Shopee platform itself, and the application will stop working with them.</p>
     </section>
 
     <section id="affiliate">
       <h2>13. Commercial content and affiliate links</h2>
       <p>Content prepared by the application is commercial in nature and <strong>contains affiliate links</strong> from the Shopee affiliate program. When a purchase is made through these links, the owner may earn a commission, at no extra cost to the buyer. The texts already carry an advertising notice and the <code>#publi</code> hashtag, and publications will follow the commercial-content rules of the platforms used.</p>
       <p>Destination shops and marketplaces have their own privacy policies, which govern the data they handle when a visitor follows a link.</p>
+      <h3>Editorial commitments for future publishing</h3>
+      <p>These commitments draw on Pinterest's Commercial and Branded Content Guidelines and Developer Guidelines and apply once publishing to Pinterest is implemented. <strong>They are commitments, not controls that already exist:</strong></p>
+      <ul>
+        <li><strong>Original, useful content:</strong> each Pin should add information for the visitor, not merely repeat the marketplace listing.</li>
+        <li><strong>Transparency:</strong> the commercial nature and the presence of an affiliate link will be stated on every Pin, with the notice in the text and, where available, Pinterest's paid partnership label.</li>
+        <li><strong>No repetitive content or spam:</strong> a daily limit on posts, no repeated reposting of the same product or image, moderate use of affiliate links and a single account of the owner's own.</li>
+        <li><strong>Individual approval:</strong> no Pin will be created without the owner's choice and approval.</li>
+        <li><strong>Image rights:</strong> only images whose use is permitted will be used, observing the affiliate program's rules and the rights of their owners, and content will be removed when necessary.</li>
+        <li><strong>No artificial engagement manipulation:</strong> no fake accounts, no asking or paying for saves or followers, and no attempts to manipulate algorithms or traffic.</li>
+      </ul>
+      <p>What already exists today: the advertising notice in the texts, individual approval, and the limit of one active publication per product and channel in the local queue.</p>
     </section>
 
     <section id="site">
@@ -207,20 +222,20 @@
 
     <section id="rights">
       <h2>15. Data subject rights</h2>
-      <p>Under the LGPD, a data subject may request confirmation of processing, access, correction, deletion of data and withdrawal of consent, among other rights, through the contact email.</p>
+      <p>Under the LGPD, a data subject may request confirmation of processing, access, correction, deletion of data and withdrawal of consent, among other rights, through the contact email. Requests will be handled according to the deadlines and procedures set by the applicable legislation, including the LGPD, where applicable.</p>
     </section>
 
     <section id="changes">
       <h2>16. Changes to this policy</h2>
       <p>This policy will be updated whenever features are implemented or changed — in particular before the Pinterest integration or any use of AI is turned on. The date of the latest update appears at the top of the page.</p>
-      <p><strong>History:</strong> on December 20, 2026 the policy was revised to reflect the already-active Shopee integration, to separate the planned Pinterest API integration from the native integration, to remove the plan to keep Pin identifiers, to provide for on-demand lookup and to address possible future AI use.</p>
+      <p><strong>History:</strong> on December 20, 2026 the policy was revised to reflect the already-active Shopee integration, to separate the planned Pinterest API integration from the native integration, to remove the plan to keep Pin identifiers, to provide for on-demand lookup and to address possible future AI use. On December 21, 2026, consistency adjustments were made: response times according to the applicable legislation, validity and re-validation of offers, relationship with Shopee, OAuth flow tokens, local backups and editorial commitments.</p>
     </section>
 
     <section id="contact">
       <h2>17. Contact</h2>
       <p>Responsible: Jhimy Nattan de Souza — Variedades AutoPublisher<br>
       Email: <a href="mailto:jhimynattan@hotmail.com">jhimynattan@hotmail.com</a></p>
-      <p>Variedades AutoPublisher is an independent project and is not affiliated with, sponsored or endorsed by Pinterest or Shopee.</p>
+      <p>Variedades AutoPublisher is an independent project. Its owner participates in the Shopee Affiliate Program. The application is not developed, sponsored or endorsed by Pinterest or Shopee.</p>
     </section>
   </main>
 

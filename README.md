@@ -47,4 +47,4 @@ As imagens em `assets/img/` foram geradas a partir de uma **cópia** do painel r
 
 Jhimy Nattan de Souza — jhimynattan@hotmail.com
 
-Projeto independente, sem vínculo com o Pinterest, a Shopee ou outros marketplaces mencionados.
+O Variedades AutoPublisher é um projeto independente. Seu proprietário participa do Programa de Afiliados da Shopee. O aplicativo não é desenvolvido, patrocinado ou endossado pelo Pinterest ou pela Shopee.
