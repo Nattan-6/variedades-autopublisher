@@ -46,7 +46,9 @@
           <li><span class="status on">Active</span><span>Official integration with the Shopee Affiliate API</span></li>
           <li><span class="status on">Active</span><span>Smart selection, drafts and approval queue</span></li>
           <li><span class="status on">Active</span><span>Local scheduling (only reserves time slots)</span></li>
-          <li><span class="status off">Planned</span><span>Publishing to Pinterest via OAuth and the official API — not active yet</span></li>
+          <li><span class="status on">Approved</span><span>Pinterest API Trial access, approved on Dec 21, 2026</span></li>
+          <li><span class="status off">In validation</span><span>Reading the Pinterest account and boards (OAuth 2.0): developed, no real connection yet</span></li>
+          <li><span class="status off">Planned</span><span>Publishing Pins — does not exist yet; Standard access pending</span></li>
         </ul>
       </aside>
     </div>
@@ -73,7 +75,7 @@
     <section id="status">
       <p class="eyebrow">Transparency</p>
       <h2>What exists today and what is still a plan</h2>
-      <p class="intro">We keep what already works clearly separate from what is only planned.</p>
+      <p class="intro">We keep what already works, what has been developed and is being validated, and what is only planned clearly separate. For Pinterest, <strong>access approval, implementation, real connection and public publishing are different stages</strong>.</p>
       <div class="table-scroll">
         <table>
           <thead><tr><th>Feature</th><th>Status</th><th>Notes</th></tr></thead>
@@ -84,7 +86,10 @@
             <tr><td>Draft posts</td><td><span class="status on">Active</span></td><td>Fixed-template text with an advertising disclosure.</td></tr>
             <tr><td>Individual review and approval</td><td><span class="status on">Active</span></td><td>Nothing moves forward without the owner's explicit choice.</td></tr>
             <tr><td>Local scheduling</td><td><span class="status on">Active</span></td><td>Only reserves a date and time in the dashboard; it does not send anything to any network.</td></tr>
-            <tr><td>Publishing to Pinterest through the official API (OAuth)</td><td><span class="status off">Planned</span></td><td>Does not exist yet. API access has not been granted to the application.</td></tr>
+            <tr><td>Pinterest API Trial access</td><td><span class="status on">Approved</span></td><td>Approved by Pinterest on Dec 21, 2026, after a manual review. Approving access does not mean the dashboard is already connected.</td></tr>
+            <tr><td>Read-only Pinterest integration (OAuth 2.0: connected account and boards)</td><td><span class="status off">In validation</span></td><td>Developed in a separate version of the private application, with 345 automated tests passing (simulated responses, no calls to Pinterest). Read-only.</td></tr>
+            <tr><td>Real connection to the Pinterest account</td><td><span class="status off">Not done</span></td><td>Has not been done yet. No Pinterest data has been obtained so far.</td></tr>
+            <tr><td>Publishing Pins through the Pinterest API</td><td><span class="status off">Planned</span></td><td>Does not exist. It depends on new development, additional permissions, the individual approval of each Pin and Standard access, which remains pending.</td></tr>
             <tr><td>Re-checking price and offer through the API before publishing</td><td><span class="status off">Planned</span></td><td>Will be built together with publishing.</td></tr>
             <tr><td>AI assistance in drafting text</td><td><span class="status off">Planned</span></td><td>Not implemented. See the <a href="privacy-policy.html#ai">Privacy Policy</a>.</td></tr>
             <tr><td>Telegram and an own offers website</td><td><span class="status off">Planned</span></td><td>No date set.</td></tr>
@@ -96,14 +101,14 @@
     <section id="how-it-works">
       <p class="eyebrow">How it works</p>
       <h2>From catalog to approval, in five steps</h2>
-      <p class="intro">This is the dashboard's real workflow, as implemented today. The last, dashed step is still a plan.</p>
+      <p class="intro">This is the dashboard's real workflow, as implemented today. The last, dashed step is still a plan: reading the Pinterest account and boards is in validation, and publishing is future work.</p>
       <ol class="steps">
         <li><h3>Catalog and Shopee API</h3><p>Products come in through the official feeds and are refreshed through the Affiliate API.</p></li>
         <li><h3>Smart selection</h3><p>Niches, filters and a commercial score point to the most promising products.</p></li>
         <li><h3>Draft</h3><p>The dashboard builds a title, description and official affiliate link, with an advertising disclosure.</p></li>
         <li><h3>Review and approval</h3><p>The owner checks each draft and approves or rejects it, one by one.</p></li>
         <li><h3>Local scheduling</h3><p>Approved drafts get a date and time reserved in the dashboard.</p></li>
-        <li class="planned"><h3>Pinterest <span class="status off">Planned</span></h3><p>Publishing via OAuth and the official API, only after access is granted.</p></li>
+        <li class="planned"><h3>Pinterest <span class="status off">Planned</span></h3><p>Publishing Pins only in a future stage, with individual approval of each Pin and Standard access.</p></li>
       </ol>
 
       <div style="margin-top:28px">
@@ -181,27 +186,53 @@
 
     <section id="pinterest">
       <p class="eyebrow">Pinterest</p>
-      <h2>Planned integration, not active</h2>
-      <p class="intro">Publishing Pins to the owner's business account is the project's next step, but it is <strong>not implemented yet</strong> and API access has not been granted to the application. Today the dashboard publishes nothing to Pinterest.</p>
-      <div class="grid">
+      <h2>Access approved, reading developed, real connection not made yet</h2>
+      <p class="intro">On December 21, 2026, after a manual review, Pinterest approved <strong>Trial access</strong> to its API for this application. The <strong>read-only</strong> integration (connected account and boards) has been developed and is <strong>being validated</strong>, but the <strong>real connection</strong> to the Pinterest account has not been made yet. <strong>Publishing Pins</strong> remains future work. Today the dashboard publishes nothing to Pinterest and obtains no data from it.</p>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>Stage</th><th>Status</th><th>What it means</th></tr></thead>
+          <tbody>
+            <tr><td>1. Access approval</td><td><span class="status on">Done</span></td><td>Pinterest approved Trial access on Dec 21, 2026. It is a permission to use the API, not a connection or a publication.</td></tr>
+            <tr><td>2. Read-only implementation</td><td><span class="status off">In validation</span></td><td>Code developed and tested with simulated responses (345 automated tests passing), in a separate version of the private application.</td></tr>
+            <tr><td>3. Real connection</td><td><span class="status off">Not done</span></td><td>It means the owner authorizing the application on Pinterest's official screen. It has not happened yet.</td></tr>
+            <tr><td>4. Public Pin publishing</td><td><span class="status off">Future</span></td><td>Not implemented. It will require a new development stage, additional permissions, the individual approval of each Pin and Standard access, which remains <strong>pending</strong>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid" style="margin-top:22px">
         <article class="card">
-          <span class="status off">Planned</span>
-          <h3>OAuth and the official API</h3>
-          <p>The connection will use only Pinterest's official OAuth 2.0 authentication. The application will never ask for or store a password or session cookies. Planned scopes: <code>user_accounts:read</code>, <code>boards:read</code>, <code>pins:read</code> and <code>pins:write</code>.</p>
+          <span class="status off">In validation</span>
+          <h3>Official OAuth 2.0</h3>
+          <p>The connection uses only Pinterest's official OAuth 2.0 authentication: the owner is taken to Pinterest's authorization screen and chooses whether to grant the permissions. The return is received by a temporary local server that answers only on this computer and checks a verification parameter (<code>state</code>). The application never asks for or stores a password or session cookies.</p>
+        </article>
+        <article class="card">
+          <span class="status off">In validation</span>
+          <h3>Initial permissions: read-only</h3>
+          <p>The initial permissions are exclusively <code>user_accounts:read</code> (identify the connected account) and <code>boards:read</code> (list boards). The application does not request <code>pins:read</code> or <code>pins:write</code> and does not create, change or delete anything on the account.</p>
+        </article>
+        <article class="card">
+          <span class="status off">In validation</span>
+          <h3>Tokens in Windows Credential Manager</h3>
+          <p>The access and refresh tokens are kept only in Windows Credential Manager, on this computer — never in the database, in backups, in configuration files or in any repository. Without that secure store, the connection is refused.</p>
+        </article>
+        <article class="card">
+          <span class="status off">In validation</span>
+          <h3>Renewal and disconnection</h3>
+          <p>The access token is renewed automatically. On disconnecting, the local tokens are always deleted and the application tries to revoke them at Pinterest; if revocation fails, the owner can revoke manually in the Pinterest account settings.</p>
+        </article>
+        <article class="card">
+          <span class="status off">In validation</span>
+          <h3>Pinterest data in memory only</h3>
+          <p>The account and boards are fetched on demand and held temporarily in the dashboard's memory, with no permanent storage in the commercial database. They will not be used to train AI models or shared with third parties.</p>
         </article>
         <article class="card">
           <span class="status off">Planned</span>
-          <h3>Every Pin chosen and approved</h3>
-          <p>No Pin will be created unless the owner has chosen and approved it individually. No following accounts, commenting, messaging, saving others' Pins or bulk automatic actions.</p>
-        </article>
-        <article class="card">
-          <span class="status off">Planned</span>
-          <h3>No Pinterest data kept</h3>
-          <p>Information obtained through the API will be fetched on demand and not copied into a database. It will not be used to train AI models or shared with third parties.</p>
+          <h3>Pins only in a future stage, one by one</h3>
+          <p>Publishing Pins will be future work and no Pin will be created unless the owner has chosen and approved it individually. No following accounts, commenting, messaging, saving others' Pins or bulk automatic actions.</p>
         </article>
       </div>
       <div class="note warn"><strong>Native Pinterest/Shopee integration — a separate matter.</strong> The owner has also linked, inside the platforms themselves, their Pinterest account to the Shopee affiliate program. That link is managed by the platforms, <strong>does not use this application's Pinterest API</strong> and gives the dashboard no access to data and no permission to publish on Pinterest.</div>
-      <p>Details on data, retention, deletion and revocation are in the <a href="privacy-policy.html">Privacy Policy</a>.</p>
+      <p>Details on data, token storage, retention, deletion and revocation are in the <a href="privacy-policy.html#pinterest">Privacy Policy</a>.</p>
     </section>
 
     <section id="affiliate">
@@ -233,7 +264,7 @@
         <li>Only official APIs, feeds and authentication of the platforms; no data scraping.</li>
         <li>No action without the owner's explicit choice and approval; no spam or artificial engagement.</li>
         <li>Minimal data, kept on the owner's computer; no sale or sharing with third parties.</li>
-        <li>Credentials and access keys in a local file, never in a public repository.</li>
+        <li>Credentials and access keys in a local file and Pinterest tokens in Windows Credential Manager, never in a public repository.</li>
         <li>This website uses no cookies, trackers, analytics or third-party resources.</li>
       </ul>
     </section>
