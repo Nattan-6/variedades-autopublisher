@@ -18,7 +18,7 @@ Os endereços em português não mudam, para não invalidar os links já cadastr
 - **Ativo:** importação do catálogo da Shopee, API oficial de Afiliados da Shopee, seleção inteligente de produtos, rascunhos, revisão e aprovação individual, agendamento local (apenas reserva horários).
 - **Aprovado:** acesso **Trial** à API do Pinterest, aprovado em 21/12/2026 após revisão manual (aprovação não é conexão nem publicação).
 - **Desenvolvido, em validação:** integração de **leitura** com o Pinterest (OAuth 2.0; permissões iniciais somente `user_accounts:read` e `boards:read`; tokens no Gerenciador de Credenciais do Windows; dados consultados só em memória). **A conexão real ainda não foi realizada.**
-- **Futuro, não implementado:** publicação de Pins (aprovação individual de cada Pin); acesso **Standard** pendente.
+- **Futuro, não implementado:** publicação de Pins (aprovação individual de cada Pin); acesso **Standard** pendente (ainda não solicitado).
 - **Planejado, não implementado:** revalidação pela API antes de publicar, uso de IA na preparação de textos, Telegram e site de ofertas.
 
 ## Estrutura

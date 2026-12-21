@@ -48,7 +48,7 @@
           <li><span class="status on">Active</span><span>Local scheduling (only reserves time slots)</span></li>
           <li><span class="status on">Approved</span><span>Pinterest API Trial access, approved on Dec 21, 2026</span></li>
           <li><span class="status off">In validation</span><span>Reading the Pinterest account and boards (OAuth 2.0): developed, no real connection yet</span></li>
-          <li><span class="status off">Planned</span><span>Publishing Pins — does not exist yet; Standard access pending</span></li>
+          <li><span class="status off">Planned</span><span>Publishing Pins — does not exist yet; Standard access pending (not requested yet)</span></li>
         </ul>
       </aside>
     </div>
@@ -87,9 +87,9 @@
             <tr><td>Individual review and approval</td><td><span class="status on">Active</span></td><td>Nothing moves forward without the owner's explicit choice.</td></tr>
             <tr><td>Local scheduling</td><td><span class="status on">Active</span></td><td>Only reserves a date and time in the dashboard; it does not send anything to any network.</td></tr>
             <tr><td>Pinterest API Trial access</td><td><span class="status on">Approved</span></td><td>Approved by Pinterest on Dec 21, 2026, after a manual review. Approving access does not mean the dashboard is already connected.</td></tr>
-            <tr><td>Read-only Pinterest integration (OAuth 2.0: connected account and boards)</td><td><span class="status off">In validation</span></td><td>Developed in a separate version of the private application, with 345 automated tests passing (simulated responses, no calls to Pinterest). Read-only.</td></tr>
+            <tr><td>Read-only Pinterest integration (OAuth 2.0: connected account and boards)</td><td><span class="status off">In validation</span></td><td>Developed and in the validation phase. Automated tests were run with simulated responses, with no calls to Pinterest; the real connection still has to be validated. Read-only.</td></tr>
             <tr><td>Real connection to the Pinterest account</td><td><span class="status off">Not done</span></td><td>Has not been done yet. No Pinterest data has been obtained so far.</td></tr>
-            <tr><td>Publishing Pins through the Pinterest API</td><td><span class="status off">Planned</span></td><td>Does not exist. It depends on new development, additional permissions, the individual approval of each Pin and Standard access, which remains pending.</td></tr>
+            <tr><td>Publishing Pins through the Pinterest API</td><td><span class="status off">Planned</span></td><td>Does not exist. It depends on new development, additional permissions, the individual approval of each Pin and Standard access, which has not been requested yet and remains pending.</td></tr>
             <tr><td>Re-checking price and offer through the API before publishing</td><td><span class="status off">Planned</span></td><td>Will be built together with publishing.</td></tr>
             <tr><td>AI assistance in drafting text</td><td><span class="status off">Planned</span></td><td>Not implemented. See the <a href="privacy-policy.html#ai">Privacy Policy</a>.</td></tr>
             <tr><td>Telegram and an own offers website</td><td><span class="status off">Planned</span></td><td>No date set.</td></tr>
@@ -193,9 +193,9 @@
           <thead><tr><th>Stage</th><th>Status</th><th>What it means</th></tr></thead>
           <tbody>
             <tr><td>1. Access approval</td><td><span class="status on">Done</span></td><td>Pinterest approved Trial access on Dec 21, 2026. It is a permission to use the API, not a connection or a publication.</td></tr>
-            <tr><td>2. Read-only implementation</td><td><span class="status off">In validation</span></td><td>Code developed and tested with simulated responses (345 automated tests passing), in a separate version of the private application.</td></tr>
+            <tr><td>2. Read-only implementation</td><td><span class="status off">In validation</span></td><td>Code developed and put through automated tests with simulated responses. The real connection still has to be validated.</td></tr>
             <tr><td>3. Real connection</td><td><span class="status off">Not done</span></td><td>It means the owner authorizing the application on Pinterest's official screen. It has not happened yet.</td></tr>
-            <tr><td>4. Public Pin publishing</td><td><span class="status off">Future</span></td><td>Not implemented. It will require a new development stage, additional permissions, the individual approval of each Pin and Standard access, which remains <strong>pending</strong>.</td></tr>
+            <tr><td>4. Public Pin publishing</td><td><span class="status off">Future</span></td><td>Not implemented. It will require a new development stage, additional permissions, the individual approval of each Pin and Standard access, which <strong>has not been requested yet</strong> and remains pending. With Trial access, Pins created through the API are visible only to their creator.</td></tr>
           </tbody>
         </table>
       </div>

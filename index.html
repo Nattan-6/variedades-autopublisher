@@ -48,7 +48,7 @@
           <li><span class="status on">Ativo</span><span>Agendamento local (apenas reserva horários)</span></li>
           <li><span class="status on">Aprovado</span><span>Acesso Trial à API do Pinterest, aprovado em 21/12/2026</span></li>
           <li><span class="status off">Em validação</span><span>Leitura de conta e pastas do Pinterest (OAuth 2.0): desenvolvida, ainda sem conexão real</span></li>
-          <li><span class="status off">Planejado</span><span>Publicação de Pins — ainda não existe; acesso Standard pendente</span></li>
+          <li><span class="status off">Planejado</span><span>Publicação de Pins — ainda não existe; acesso Standard pendente (ainda não solicitado)</span></li>
         </ul>
       </aside>
     </div>
@@ -87,9 +87,9 @@
             <tr><td>Revisão e aprovação individual</td><td><span class="status on">Ativo</span></td><td>Nada avança sem a escolha explícita do proprietário.</td></tr>
             <tr><td>Agendamento local</td><td><span class="status on">Ativo</span></td><td>Apenas reserva data e horário no painel; não envia nada a nenhuma rede.</td></tr>
             <tr><td>Acesso Trial à API do Pinterest</td><td><span class="status on">Aprovado</span></td><td>Aprovado pelo Pinterest em 21/12/2026, após revisão manual. Aprovar o acesso não significa que o painel já esteja conectado.</td></tr>
-            <tr><td>Integração de leitura com o Pinterest (OAuth 2.0: conta conectada e pastas)</td><td><span class="status off">Em validação</span></td><td>Desenvolvida em versão separada do aplicativo privado, com 345 testes automatizados aprovados (respostas simuladas, sem chamadas ao Pinterest). Somente leitura.</td></tr>
+            <tr><td>Integração de leitura com o Pinterest (OAuth 2.0: conta conectada e pastas)</td><td><span class="status off">Em validação</span></td><td>Desenvolvida e em fase de validação. Foram realizados testes automatizados com respostas simuladas, sem chamadas ao Pinterest; a conexão real ainda será validada. Somente leitura.</td></tr>
             <tr><td>Conexão real com a conta do Pinterest</td><td><span class="status off">Não realizada</span></td><td>Ainda não foi feita. Nenhum dado do Pinterest foi obtido até agora.</td></tr>
-            <tr><td>Publicação de Pins pela API do Pinterest</td><td><span class="status off">Planejado</span></td><td>Não existe. Depende de nova implementação, de permissões adicionais, da aprovação individual de cada Pin e do acesso Standard, que continua pendente.</td></tr>
+            <tr><td>Publicação de Pins pela API do Pinterest</td><td><span class="status off">Planejado</span></td><td>Não existe. Depende de nova implementação, de permissões adicionais, da aprovação individual de cada Pin e do acesso Standard, que ainda não foi solicitado e continua pendente.</td></tr>
             <tr><td>Revalidação de preço e oferta na API antes de publicar</td><td><span class="status off">Planejado</span></td><td>Será implementada junto com a publicação.</td></tr>
             <tr><td>Apoio de IA na preparação de textos</td><td><span class="status off">Planejado</span></td><td>Não implementado. Ver a <a href="politica-de-privacidade.html#ia">Política de Privacidade</a>.</td></tr>
             <tr><td>Telegram e site próprio de ofertas</td><td><span class="status off">Planejado</span></td><td>Sem prazo definido.</td></tr>
@@ -193,9 +193,9 @@
           <thead><tr><th>Etapa</th><th>Situação</th><th>O que significa</th></tr></thead>
           <tbody>
             <tr><td>1. Aprovação do acesso</td><td><span class="status on">Concluída</span></td><td>O Pinterest aprovou o acesso Trial em 21/12/2026. É uma autorização para usar a API, não uma conexão nem uma publicação.</td></tr>
-            <tr><td>2. Implementação da leitura</td><td><span class="status off">Em validação</span></td><td>Código desenvolvido e testado com respostas simuladas (345 testes automatizados aprovados), em versão separada do aplicativo privado.</td></tr>
+            <tr><td>2. Implementação da leitura</td><td><span class="status off">Em validação</span></td><td>Código desenvolvido e submetido a testes automatizados com respostas simuladas. A conexão real ainda será validada.</td></tr>
             <tr><td>3. Conexão real</td><td><span class="status off">Não realizada</span></td><td>Consiste em o proprietário autorizar o aplicativo na tela oficial do Pinterest. Ainda não aconteceu.</td></tr>
-            <tr><td>4. Publicação pública de Pins</td><td><span class="status off">Futura</span></td><td>Não implementada. Exigirá nova etapa de desenvolvimento, permissões adicionais, aprovação individual de cada Pin e o acesso Standard, que continua <strong>pendente</strong>.</td></tr>
+            <tr><td>4. Publicação pública de Pins</td><td><span class="status off">Futura</span></td><td>Não implementada. Exigirá nova etapa de desenvolvimento, permissões adicionais, aprovação individual de cada Pin e o acesso Standard, que <strong>ainda não foi solicitado</strong> e continua pendente. No acesso Trial, os Pins criados pela API são visíveis somente ao próprio criador.</td></tr>
           </tbody>
         </table>
       </div>
