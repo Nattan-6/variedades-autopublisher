@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — Variedades AutoPublisher</title>
-  <meta name="description" content="Privacy Policy of Variedades AutoPublisher: data handled today (Shopee), read-only Pinterest integration via OAuth 2.0 (Trial access approved, real connection not made yet), token storage, retention, deletion, security, revocation and contact.">
+  <meta name="description" content="Variedades AutoPublisher Privacy Policy. Shopee data, read-only Pinterest account and board access, local storage, retention, deletion and revocation.">
   <link rel="alternate" hreflang="pt-BR" href="https://nattan-6.github.io/variedades-autopublisher/politica-de-privacidade.html">
   <link rel="alternate" hreflang="en" href="https://nattan-6.github.io/variedades-autopublisher/en/privacy-policy.html">
   <link rel="stylesheet" href="../style.css">
@@ -29,16 +29,16 @@
 
   <main id="content" class="wrap doc">
     <h1>Privacy Policy</h1>
-    <p class="meta">Variedades AutoPublisher · Effective from December 16, 2026 · Last updated: December 21, 2026 · <a href="../politica-de-privacidade.html" lang="pt-BR" hreflang="pt-BR">Ler em português</a></p>
+    <p class="meta">Variedades AutoPublisher · Effective from December 16, 2026 · Last updated: December 22, 2026 · <a href="../politica-de-privacidade.html" lang="pt-BR" hreflang="pt-BR">Ler em português</a></p>
 
-    <p>This policy explains how the <strong>Variedades AutoPublisher</strong> application (the “application”) handles data today and how it will handle data in its Pinterest integration, whose Trial access has been approved but which has not actually been connected yet. It takes into account the Pinterest Developer Guidelines and Developer and API Terms of Service, and Brazil's General Data Protection Law (Law No. 13,709/2018 — LGPD). The Portuguese version is the original; this English version is provided for convenience.</p>
+    <p>This policy explains how the <strong>Variedades AutoPublisher</strong> application (the “application”) handles Shopee data and reads the owner’s Pinterest account and boards. It takes into account the Pinterest Developer Guidelines and Developer and API Terms of Service, and Brazil's General Data Protection Law (Law No. 13,709/2018 — LGPD). The Portuguese version is the original; this English version is provided for convenience.</p>
 
     <div class="summary">
-      <h2>Summary: what is active, what is in validation and what is planned</h2>
+      <h2>Active and planned features</h2>
       <ul class="checks">
         <li><strong>Active today:</strong> integration with the Shopee Affiliate API and <em>local</em> storage of commercial product data, affiliate links and the draft queue. Nothing is published to any network.</li>
         <li><strong>Approved:</strong> on December 21, 2026, after a manual review, Pinterest approved <strong>Trial</strong> access to its API for this application. Approving access is not the same as connecting to the account or publishing Pins.</li>
-        <li><strong>Developed, in validation:</strong> the <strong>read-only</strong> Pinterest integration (OAuth 2.0; connected account and boards), with the permissions <code>user_accounts:read</code> and <code>boards:read</code>. The <strong>real connection has not been made yet</strong>; <strong>today no data is obtained from Pinterest</strong>.</li>
+        <li><strong>Read-only Pinterest access.</strong> The owner authorized the connection via OAuth 2.0. The dashboard has retrieved the account and boards using <code>user_accounts:read</code> and <code>boards:read</code>.</li>
         <li><strong>Future, not implemented:</strong> publishing Pins, subject to the individual approval of each Pin. <strong>Standard</strong> access has not been requested yet and remains pending.</li>
         <li><strong>Planned, not implemented:</strong> possible use of AI to help prepare text.</li>
         <li>The application is for the owner's exclusive use and does not collect data from visitors, buyers or followers.</li>
@@ -49,7 +49,7 @@
       <ol>
         <li><a href="#controller">Responsible person and exclusive use</a></li>
         <li><a href="#shopee">Active integration: Shopee</a></li>
-        <li><a href="#pinterest">Pinterest integration: Trial approved, reading in validation</a></li>
+        <li><a href="#pinterest">Pinterest integration: Trial approved, read access verified</a></li>
         <li><a href="#native">Native Pinterest/Shopee integration</a></li>
         <li><a href="#data">Own data and third-party data</a></li>
         <li><a href="#purposes">Purposes</a></li>
@@ -86,8 +86,8 @@
     </section>
 
     <section id="pinterest">
-      <h2>3. Pinterest integration: Trial access approved, reading in validation</h2>
-      <div class="note warn"><strong>Real connection not made yet.</strong> Trial access has been approved and the read-only integration has been developed and is being validated, but the application has not yet connected to the Pinterest account: no Pinterest data has been obtained, stored or processed so far. What follows describes how the integration will work from the first real connection. Publishing Pins <strong>does not exist</strong>. Using the API depends on the access granted by Pinterest, and material changes to the integration will be submitted for a new review, as the Developer Terms require.</div>
+      <h2>3. Pinterest integration: Trial access approved, read access verified</h2>
+      <div class="note"><strong>Read access verified.</strong> With Trial access, the application reads the account and boards at the owner’s request. The owner can prepare drafts and confirm each Pin’s destination locally. Pin publishing has not been implemented. Using the API depends on the access granted by Pinterest, and material changes to the integration will be submitted for a new review, as the Developer Terms require.</div>
 
       <h3>Approval, implementation, real connection and public publishing</h3>
       <p>These are four different stages, and only the first two have been reached:</p>
@@ -96,8 +96,8 @@
           <thead><tr><th>Stage</th><th>Status</th><th>What it means</th></tr></thead>
           <tbody>
             <tr><td>1. Access approval</td><td>Done</td><td>On December 21, 2026, after a manual review, Pinterest approved <strong>Trial</strong> access to the API for this application. It is a permission to use the API, not a connection or a publication.</td></tr>
-            <tr><td>2. Implementation of the read-only integration</td><td>Developed; in validation</td><td>Read-only integration developed and in the validation phase. Automated tests were run with simulated responses, with no calls to Pinterest; the real connection still has to be validated.</td></tr>
-            <tr><td>3. Real connection to the owner's account</td><td><strong>Not done</strong></td><td>It means the owner authorizing the application on Pinterest's official screen. It has not happened yet; until then, no Pinterest data is obtained.</td></tr>
+            <tr><td>2. Implementation of the read-only integration</td><td>Verified</td><td>On-demand access tested with simulated data and the owner’s account.</td></tr>
+            <tr><td>3. Real connection to the owner's account</td><td>Completed</td><td>After OAuth 2.0 authorization, the dashboard retrieved the account and listed its boards.</td></tr>
             <tr><td>4. Public Pin publishing</td><td>Future; not implemented</td><td>It will require a new development stage, additional permissions, the individual approval of each Pin and <strong>Standard</strong> access, which <strong>has not been requested yet</strong> and remains pending. With Trial access, Pins created through the API are visible only to their creator.</td></tr>
           </tbody>
         </table>
@@ -126,8 +126,8 @@
           <thead><tr><th>Data</th><th>Source</th><th>Purpose</th><th>Kept?</th></tr></thead>
           <tbody>
             <tr><td>OAuth access and refresh tokens</td><td>Pinterest, after the owner's authorization</td><td>Make authorized API calls</td><td>Yes, locally only, in Windows Credential Manager, while the connection is active. Never in the database</td></tr>
-            <tr><td>Connected account and boards read from the API</td><td>Pinterest API</td><td>Confirm the account and check the boards</td><td><strong>Not permanently.</strong> Held temporarily in the dashboard's memory while in use; no permanent storage in the commercial database</td></tr>
-            <tr><td>Draft content (image, title, description, link)</td><td>The owner's own commercial data</td><td>Build the Pin</td><td>Yes, in the local queue (see section 5)</td></tr>
+            <tr><td>Connected account and boards read from the API</td><td>Pinterest API</td><td>Identify the account, list boards, suggest destinations and let the owner confirm them</td><td><strong>Not permanently.</strong> Held temporarily in the dashboard's memory while in use; no permanent storage in the commercial database</td></tr>
+            <tr><td>Draft content (image, title, description, alt text, link)</td><td>The owner's own commercial data</td><td>Build the Pin</td><td>Yes, in the local queue (see section 5)</td></tr>
           </tbody>
         </table>
       </div>
@@ -142,7 +142,7 @@
       <p>On disconnecting, the application <strong>always deletes the local tokens</strong> and, by default, <strong>tries to revoke them at Pinterest</strong>; the Pinterest data shown on screen is also discarded. The revocation attempt may fail (for example, because of no network or a Pinterest requirement, such as two-step verification on the account that owns the application). In that case the local tokens remain deleted and the dashboard points to manual revocation, which the owner can also do at any time (see section 12).</p>
 
       <h3>Data fetched: in memory only, on demand</h3>
-      <p>In line with Pinterest's guidelines, the connected account and boards are fetched <strong>on demand</strong>, that is, when the owner asks, and are held <strong>temporarily in memory</strong> in the dashboard session only so they can be shown. They are <strong>not written to the commercial database</strong>, to backups or to other files, and are discarded on disconnecting, when the clear-screen option is used or when the dashboard session ends; for new information, the API is queried again. The application's own records (draft status, approval and reserved time) are the owner's commercial data and not Pinterest information.</p>
+      <p>At the owner’s request, the dashboard displays the account or boards and may suggest destinations based on the product and its category. Retrieved data, category-to-board mappings, board selections and destination confirmations stay <strong>in session memory only</strong>. The application does not write them to its database, files, logs or backups. Disconnecting or ending the session clears this data. If the owner changes accounts, the dashboard clears previous destinations when it detects the change on the next lookup. Changing a Pin’s board requires a new confirmation. The local records of content approval and scheduled time are separate.</p>
     </section>
 
     <section id="native">
@@ -162,7 +162,7 @@
           <thead><tr><th>Type</th><th>Examples</th><th>Handling</th></tr></thead>
           <tbody>
             <tr><td><strong>The owner's own commercial data</strong></td><td>Catalog and offers obtained from Shopee through the owner's affiliate registration; generated affiliate links; drafts, approvals and reserved times; dashboard preferences</td><td>Stored locally for as long as they are useful to the business; the owner can delete them at any time (section 10).</td></tr>
-            <tr><td><strong>Data obtained from third parties through APIs</strong></td><td>Today, Shopee product data (section 2). After the real connection, the connected Pinterest account and boards (section 3)</td><td>Handled under each platform's rules. Pinterest data is held <strong>only temporarily in memory</strong>, with no permanent storage, and <strong>will not be used to train AI</strong>.</td></tr>
+            <tr><td><strong>Data obtained from third parties through APIs</strong></td><td>Shopee product data (section 2) and the connected Pinterest account and boards (section 3)</td><td>Handled under each platform's rules. Pinterest data is held <strong>only temporarily in memory</strong>, with no permanent storage, and <strong>will not be used to train AI</strong>.</td></tr>
           </tbody>
         </table>
       </div>
@@ -171,7 +171,7 @@
 
     <section id="purposes">
       <h2>6. Purposes of processing</h2>
-      <p>Data is used only to: select products and prepare promotion drafts; generate and validate affiliate links; organize the review queue and local scheduling; after the real connection, authenticate the owner's Pinterest account and read its account data and boards, for reading only; and, in the future, publish on it the content the owner approves.</p>
+      <p>The application uses this data to select products, prepare drafts, generate and validate affiliate links, and manage local review and scheduling. It authenticates the owner with Pinterest and reads the account and boards so the owner can select a destination for each Pin. Future publishing will require individual authorization.</p>
       <p>It will not be used for advertising outside the platforms, to build profiles of people, to be combined with personal data from other services, or to train or improve artificial-intelligence or machine-learning models (see section 7). Since the owner is the only user, consent for the Pinterest connection will be given by the owner personally on the platform's official authorization screen.</p>
     </section>
 
@@ -189,7 +189,7 @@
 
     <section id="sharing">
       <h2>8. Sharing</h2>
-      <p>The application <strong>does not sell, rent or share</strong> data with third parties, including advertising networks and data brokers. Data travels only between the owner's computer and the official platforms it integrates with (Shopee and, from the real connection onward, Pinterest), over encrypted connections (HTTPS).</p>
+      <p>The application <strong>does not sell, rent or share</strong> data with third parties, including advertising networks and data brokers. Data travels only between the owner's computer and the official platforms it integrates with (Shopee and Pinterest), over encrypted connections (HTTPS).</p>
     </section>
 
     <section id="retention">
@@ -198,8 +198,8 @@
         <li><strong>Shopee commercial data, links and draft queue:</strong> kept in the local database while useful to the owner's business. Commercial data has a configurable validity period, 48 hours by default. Expired data is identified and is no longer eligible in smart selection until the API is queried again. <strong>Mandatory re-validation through the API before any publication is a planned feature and is not yet implemented</strong>.</li>
         <li><strong>Local database backups:</strong> kept on the owner's computer until the owner removes them. There is no automatic deletion (see section 10).</li>
         <li><strong>Shopee API call log:</strong> kept locally, without credentials, for limit control.</li>
-        <li><strong>Pinterest OAuth tokens (from the real connection onward):</strong> kept only in Windows Credential Manager and only while the connection is active. They are renewed automatically and deleted on disconnecting, or when a renewal is refused. They are not kept in the database or in backups.</li>
-        <li><strong>Information obtained through the Pinterest API (from the real connection onward):</strong> held only temporarily in the dashboard's memory while in use, with no permanent storage in the commercial database or in files, and discarded on disconnecting, when the screen is cleared or when the dashboard session ends. It is fetched on demand. Nothing has been obtained today, because the real connection has not been made yet.</li>
+        <li><strong>Pinterest OAuth tokens:</strong> kept only in Windows Credential Manager and only while the connection is active. They are renewed automatically and deleted on disconnecting, or when a renewal is refused. They are not kept in the database or in backups.</li>
+        <li><strong>Information obtained through the Pinterest API:</strong> held only temporarily in the dashboard's memory while in use, with no permanent storage in the commercial database or in files, and discarded on disconnecting, when the screen is cleared or when the dashboard session ends. It is fetched on demand.</li>
       </ul>
     </section>
 
@@ -207,7 +207,7 @@
       <h2>10. Data deletion</h2>
       <p>Because the data sits on the owner's computer, the owner can delete it at any time by removing the local database.</p>
       <p>There are also <strong>local backups of the database</strong>, made at specific moments (for example, before application updates) and kept on the same computer. They contain the same commercial data as the database (Shopee catalog, links and draft queue) but not the secret key or any tokens; they contain only the Shopee affiliate identifier, which also appears in public links. <strong>There is no automatic routine to delete these copies</strong>: deleting data must also take these files into account, and they have to be removed manually, as applicable.</p>
-      <p>Since the real connection to Pinterest has not been made yet, no Pinterest information has been obtained and no existing backup contains Pinterest tokens or data. Even after the real connection, the tokens will sit only in Windows Credential Manager (deleted on disconnecting) and the data fetched will sit only in memory, so the database and its backups will not receive them. The database keeps only the application's own record of the status of the Pinterest API access request (for example, “Trial access approved”), which is the application's own information. If any Pinterest data ever comes into the application's possession, it will be deleted, including copies and derivatives, without undue delay and within the deadlines required by the Pinterest Developer and API Terms — in particular when access is revoked, the account is deleted, Pinterest asks for it, or the data is no longer needed.</p>
+      <p>Tokens are kept in Windows Credential Manager and deleted on disconnect. Pinterest query results and Pin destinations stay in session memory. The database and backups may record the status of the API access request but do not store tokens or query results. Any Pinterest data held by the application will be deleted, including copies and derivatives, without undue delay and within the deadlines required by the Pinterest Developer and API Terms — in particular when access is revoked, the account is deleted, Pinterest asks for it, or the data is no longer needed.</p>
       <p>Requests for deletion or for information about this policy can be sent to <a href="mailto:jhimynattan@hotmail.com">jhimynattan@hotmail.com</a> and will be handled according to the deadlines and procedures set by the applicable legislation, including the LGPD, where applicable.</p>
       <p>Content that may be published on Pinterest remains on the owner's account and can be deleted directly on the platform.</p>
     </section>
@@ -231,7 +231,7 @@
         <li><strong>Through the application itself:</strong> on disconnecting, the local tokens are always deleted and the application tries to revoke them at Pinterest. If revocation fails (for example, because of no network or a Pinterest requirement), the local tokens remain deleted and the dashboard points to manual revocation.</li>
         <li><strong>Manually, at any time:</strong> in the Pinterest account settings, in the connected-apps area, without depending on the application. If access is revoked this way, the next renewal will be refused and the application will delete the local tokens and ask for a new connection.</li>
       </ul>
-      <p>Today there is no access to revoke, because the real connection has not been made yet. Access to the Shopee credentials can be ended by the owner on the Shopee platform itself, and the application will stop working with them.</p>
+      <p>Access to the Shopee credentials can be ended by the owner on the Shopee platform itself, and the application will stop working with them.</p>
     </section>
 
     <section id="affiliate">
@@ -263,8 +263,9 @@
 
     <section id="changes">
       <h2>16. Changes to this policy</h2>
-      <p>This policy will be updated whenever features are implemented or changed — in particular before the real connection to Pinterest, Pin publishing or any use of AI. The date of the latest update appears at the top of the page.</p>
-      <p><strong>History:</strong> on December 20, 2026 the policy was revised to reflect the already-active Shopee integration, to separate the planned Pinterest API integration from the native integration, to remove the plan to keep Pin identifiers, to provide for on-demand lookup and to address possible future AI use. On December 21, 2026, consistency adjustments were made: response times according to the applicable legislation, validity and re-validation of offers, relationship with Shopee, OAuth flow tokens, local backups and editorial commitments, plus the clarification that the database and backups hold the Shopee affiliate identifier but not the secret key or any tokens. Also on December 21, 2026, after Pinterest approved Trial access, the policy was updated to: report the approval and distinguish approval, implementation, real connection and public publishing; report that the read-only integration has been developed and is being validated, with no real connection; update the description of OAuth 2.0 and limit the initial permissions to <code>user_accounts:read</code> and <code>boards:read</code>; describe token storage in Windows Credential Manager, renewal, local deletion and revocation on disconnecting (including manual revocation); report that the data fetched is held only temporarily in memory; and keep Pin publishing as a future feature and Standard access as pending (not requested yet), noting that with Trial access Pins created through the API are visible only to their creator.</p>
+      <p>This policy will be updated whenever features are implemented or changed — in particular before Pin publishing or any use of AI. The date of the latest update appears at the top of the page.</p>
+      <p><strong>History:</strong> on December 20, 2026 the policy was revised to reflect the already-active Shopee integration, to separate the planned Pinterest API integration from the native integration, to remove the plan to keep Pin identifiers, to provide for on-demand lookup and to address possible future AI use. On December 21, 2026, consistency adjustments were made: response times according to the applicable legislation, validity and re-validation of offers, relationship with Shopee, OAuth flow tokens, local backups and editorial commitments, plus the clarification that the database and backups hold the Shopee affiliate identifier but not the secret key or any tokens. Also on December 21, 2026, after Pinterest approved Trial access, the policy was updated to: report the approval and distinguish approval, implementation, real connection and public publishing; report that read access was being tested at that time; update the description of OAuth 2.0 and limit the initial permissions to <code>user_accounts:read</code> and <code>boards:read</code>; describe token storage in Windows Credential Manager, renewal, local deletion and revocation on disconnecting (including manual revocation); report that the data fetched is held only temporarily in memory; and keep Pin publishing as a future feature and Standard access as pending (not requested yet), noting that with Trial access Pins created through the API are visible only to their creator.</p>
+      <p><strong>December 22, 2026.</strong> We recorded verification of read access to the Pinterest account and boards and clarified how destination confirmations work in session memory.</p>
     </section>
 
     <section id="contact">
