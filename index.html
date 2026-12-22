@@ -47,7 +47,7 @@
           <li><span class="status on">Ativo</span><span>Seleção inteligente, rascunhos e fila de aprovação</span></li>
           <li><span class="status on">Ativo</span><span>Agendamento local (apenas reserva horários)</span></li>
           <li><span class="status on">Aprovado</span><span>Acesso Trial à API do Pinterest, aprovado em 21/12/2026</span></li>
-          <li><span class="status off">Em validação</span><span>Leitura de conta e pastas do Pinterest (OAuth 2.0): desenvolvida, ainda sem conexão real</span></li>
+          <li><span class="status on">Ativo</span><span>Consulta da conta e das pastas do Pinterest em modo de leitura</span></li>
           <li><span class="status off">Planejado</span><span>Publicação de Pins — ainda não existe; acesso Standard pendente (ainda não solicitado)</span></li>
         </ul>
       </aside>
@@ -75,7 +75,7 @@
     <section id="situacao">
       <p class="eyebrow">Transparência</p>
       <h2>O que existe hoje e o que ainda é plano</h2>
-      <p class="intro">Separamos com clareza o que já funciona, o que foi desenvolvido e está em validação e o que está apenas planejado. No caso do Pinterest, <strong>aprovação do acesso, implementação, conexão real e publicação pública são etapas diferentes</strong>.</p>
+      <p class="intro">O painel prepara rascunhos e consulta a conta e as pastas do Pinterest. A publicação de Pins continua em planejamento.</p>
       <div class="table-scroll">
         <table>
           <thead><tr><th>Recurso</th><th>Situação</th><th>Observação</th></tr></thead>
@@ -86,9 +86,9 @@
             <tr><td>Rascunhos de publicação</td><td><span class="status on">Ativo</span></td><td>Textos por modelo fixo, com aviso de publicidade.</td></tr>
             <tr><td>Revisão e aprovação individual</td><td><span class="status on">Ativo</span></td><td>Nada avança sem a escolha explícita do proprietário.</td></tr>
             <tr><td>Agendamento local</td><td><span class="status on">Ativo</span></td><td>Apenas reserva data e horário no painel; não envia nada a nenhuma rede.</td></tr>
-            <tr><td>Acesso Trial à API do Pinterest</td><td><span class="status on">Aprovado</span></td><td>Aprovado pelo Pinterest em 21/12/2026, após revisão manual. Aprovar o acesso não significa que o painel já esteja conectado.</td></tr>
-            <tr><td>Integração de leitura com o Pinterest (OAuth 2.0: conta conectada e pastas)</td><td><span class="status off">Em validação</span></td><td>Desenvolvida e em fase de validação. Foram realizados testes automatizados com respostas simuladas, sem chamadas ao Pinterest; a conexão real ainda será validada. Somente leitura.</td></tr>
-            <tr><td>Conexão real com a conta do Pinterest</td><td><span class="status off">Não realizada</span></td><td>Ainda não foi feita. Nenhum dado do Pinterest foi obtido até agora.</td></tr>
+            <tr><td>Acesso Trial à API do Pinterest</td><td><span class="status on">Aprovado</span></td><td>O Pinterest aprovou o acesso Trial em 21 de dezembro de 2026, após revisão manual.</td></tr>
+            <tr><td>Integração de leitura com o Pinterest (OAuth 2.0: conta conectada e pastas)</td><td><span class="status on">Validada</span></td><td>O proprietário pode consultar a conta e listar as pastas disponíveis sob demanda.</td></tr>
+            <tr><td>Conexão real com a conta do Pinterest</td><td><span class="status on">Realizada</span></td><td>O proprietário autorizou a conexão via OAuth 2.0 e verificou a leitura da conta e das pastas.</td></tr>
             <tr><td>Publicação de Pins pela API do Pinterest</td><td><span class="status off">Planejado</span></td><td>Não existe. Depende de nova implementação, de permissões adicionais, da aprovação individual de cada Pin e do acesso Standard, que ainda não foi solicitado e continua pendente.</td></tr>
             <tr><td>Revalidação de preço e oferta na API antes de publicar</td><td><span class="status off">Planejado</span></td><td>Será implementada junto com a publicação.</td></tr>
             <tr><td>Apoio de IA na preparação de textos</td><td><span class="status off">Planejado</span></td><td>Não implementado. Ver a <a href="politica-de-privacidade.html#ia">Política de Privacidade</a>.</td></tr>
@@ -101,12 +101,12 @@
     <section id="como-funciona">
       <p class="eyebrow">Como funciona</p>
       <h2>Do catálogo à aprovação, em cinco passos</h2>
-      <p class="intro">Este é o fluxo real do painel, como está implementado hoje. O último passo, tracejado, ainda é plano: a leitura de conta e pastas do Pinterest está em validação e a publicação é futura.</p>
+      <p class="intro">A revisão acontece no painel. O proprietário pode consultar as pastas do Pinterest e confirmar um destino para cada rascunho. O último passo, tracejado, mostra a publicação planejada.</p>
       <ol class="steps">
         <li><h3>Catálogo e API da Shopee</h3><p>Produtos entram pelos feeds oficiais e são atualizados pela API de Afiliados.</p></li>
         <li><h3>Seleção inteligente</h3><p>Nichos, filtros e uma nota comercial apontam os produtos mais promissores.</p></li>
         <li><h3>Rascunho</h3><p>O painel monta título, descrição e link oficial de afiliado, com aviso de publicidade.</p></li>
-        <li><h3>Revisão e aprovação</h3><p>O proprietário confere cada rascunho e aprova ou rejeita, um a um.</p></li>
+        <li><h3>Revisão e aprovação</h3><p>O proprietário revisa o conteúdo de cada Pin. A confirmação da pasta vale apenas na sessão atual.</p></li>
         <li><h3>Agendamento local</h3><p>Os aprovados recebem data e horário reservados no painel.</p></li>
         <li class="planned"><h3>Pinterest <span class="status off">Planejado</span></h3><p>Publicação de Pins somente em etapa futura, com aprovação individual de cada Pin e acesso Standard.</p></li>
       </ol>
@@ -186,44 +186,44 @@
 
     <section id="pinterest">
       <p class="eyebrow">Pinterest</p>
-      <h2>Acesso aprovado, leitura desenvolvida, conexão real ainda não feita</h2>
-      <p class="intro">Em 21 de dezembro de 2026, após revisão manual, o Pinterest aprovou o <strong>acesso Trial</strong> à sua API para este aplicativo. A integração de <strong>leitura</strong> (conta conectada e pastas) foi desenvolvida e está <strong>em fase de validação</strong>, mas a <strong>conexão real</strong> com a conta do Pinterest ainda não foi realizada. A <strong>publicação de Pins</strong> continua sendo funcionalidade futura. Hoje nenhum conteúdo é publicado no Pinterest pelo painel e nenhum dado é obtido de lá.</p>
+      <h2>Conexão validada para leitura da conta e das pastas</h2>
+      <p class="intro">O Pinterest aprovou o <strong>acesso Trial</strong> em 21 de dezembro de 2026. Com a autorização do proprietário, o painel consultou a conta e listou as pastas pela API oficial. O aplicativo ainda não publica Pins.</p>
       <div class="table-scroll">
         <table>
           <thead><tr><th>Etapa</th><th>Situação</th><th>O que significa</th></tr></thead>
           <tbody>
             <tr><td>1. Aprovação do acesso</td><td><span class="status on">Concluída</span></td><td>O Pinterest aprovou o acesso Trial em 21/12/2026. É uma autorização para usar a API, não uma conexão nem uma publicação.</td></tr>
-            <tr><td>2. Implementação da leitura</td><td><span class="status off">Em validação</span></td><td>Código desenvolvido e submetido a testes automatizados com respostas simuladas. A conexão real ainda será validada.</td></tr>
-            <tr><td>3. Conexão real</td><td><span class="status off">Não realizada</span></td><td>Consiste em o proprietário autorizar o aplicativo na tela oficial do Pinterest. Ainda não aconteceu.</td></tr>
+            <tr><td>2. Implementação da leitura</td><td><span class="status on">Validada</span></td><td>A leitura foi testada com respostas simuladas e com a conta do proprietário.</td></tr>
+            <tr><td>3. Conexão real</td><td><span class="status on">Realizada</span></td><td>O proprietário concedeu acesso de leitura na tela oficial do Pinterest.</td></tr>
             <tr><td>4. Publicação pública de Pins</td><td><span class="status off">Futura</span></td><td>Não implementada. Exigirá nova etapa de desenvolvimento, permissões adicionais, aprovação individual de cada Pin e o acesso Standard, que <strong>ainda não foi solicitado</strong> e continua pendente. No acesso Trial, os Pins criados pela API são visíveis somente ao próprio criador.</td></tr>
           </tbody>
         </table>
       </div>
       <div class="grid" style="margin-top:22px">
         <article class="card">
-          <span class="status off">Em validação</span>
+          <span class="status on">Implementado</span>
           <h3>OAuth 2.0 oficial</h3>
           <p>A conexão usa somente a autenticação oficial OAuth 2.0 do Pinterest: o proprietário é levado à tela de autorização do Pinterest e escolhe se concede as permissões. O retorno é recebido por um servidor local temporário, que responde apenas neste computador e confere um parâmetro de verificação (<code>state</code>). O aplicativo nunca pede nem guarda a senha ou cookies de sessão.</p>
         </article>
         <article class="card">
-          <span class="status off">Em validação</span>
+          <span class="status on">Implementado</span>
           <h3>Permissões iniciais: somente leitura</h3>
           <p>As permissões iniciais são exclusivamente <code>user_accounts:read</code> (identificar a conta conectada) e <code>boards:read</code> (listar as pastas). O aplicativo não pede <code>pins:read</code> nem <code>pins:write</code> e não cria, altera nem exclui nada na conta.</p>
         </article>
         <article class="card">
-          <span class="status off">Em validação</span>
+          <span class="status on">Implementado</span>
           <h3>Tokens no Gerenciador de Credenciais do Windows</h3>
           <p>Os tokens de acesso e de atualização ficam somente no Gerenciador de Credenciais do Windows, neste computador — nunca no banco de dados, nas cópias de segurança, em arquivos de configuração ou em qualquer repositório. Sem esse cofre seguro, a conexão é recusada.</p>
         </article>
         <article class="card">
-          <span class="status off">Em validação</span>
+          <span class="status on">Implementado</span>
           <h3>Renovação e desconexão</h3>
           <p>O token de acesso é renovado automaticamente. Ao desconectar, os tokens locais são sempre apagados e o aplicativo tenta revogá-los no Pinterest; se a revogação falhar, o proprietário pode revogar manualmente nas configurações da conta do Pinterest.</p>
         </article>
         <article class="card">
-          <span class="status off">Em validação</span>
+          <span class="status on">Implementado</span>
           <h3>Dados do Pinterest só em memória</h3>
-          <p>Conta e pastas são consultadas sob demanda e ficam temporariamente na memória do painel, sem armazenamento permanente no banco comercial. Elas não serão usadas para treinar modelos de IA nem compartilhadas com terceiros.</p>
+          <p>Os dados consultados, as associações de pastas e a confirmação do destino de cada Pin ficam na memória da sessão. Ao mudar a pasta ou iniciar outra sessão, o proprietário precisa confirmar o destino novamente. Esses dados não são compartilhados com terceiros nem usados para treinar IA.</p>
         </article>
         <article class="card">
           <span class="status off">Planejado</span>
